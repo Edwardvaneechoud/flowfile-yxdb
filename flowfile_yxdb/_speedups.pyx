@@ -143,7 +143,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
     cdef Py_ssize_t rsize = <Py_ssize_t>read_uint(base + 8, 4)
     cdef Py_ssize_t pos = 12, r, j, p, n, start, maxw
     cdef const uint8_t* rec
-    cdef uint8_t b, kind, tnull, zero, ibase, long_prefix
+    cdef uint8_t b, kind, tnull, ibase, long_prefix
     cdef uint64_t u
     cdef int64_t iv
     cdef double d
@@ -175,7 +175,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                 if b & 0x80:
                     n = b & 0x7F
                     start = p + 1
-                elif b == 0x00 or b == 0x41:
+                elif b == 0x41:
                     col.append(None)
                     p += 1
                     continue
@@ -187,10 +187,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                 elif b == 0x11:
                     if p + 9 > rsize:
                         raise error_cls("value runs past the end of the record", record=first_record + r, field=names[j], offset=p)
-                    n = <Py_ssize_t>read_uint(rec + p + 5, 4)
-                    raw = blob(<Py_ssize_t>read_uint(rec + p + 1, 4))[:n]
-                    if len(raw) != n:
-                        raise error_cls(f"blob holds {len(raw)} bytes, the reference says {n}", record=first_record + r, field=names[j], offset=p)
+                    raw = blob(read_uint(rec + p + 1, 8))  # the whole blob block is the value
                     try:
                         col.append(raw.decode("utf-8"))
                     except UnicodeDecodeError as e:
@@ -215,7 +212,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                 if b & 0x80:
                     n = b & 0x7F
                     start = p + 1
-                elif b == 0x00 or b == 0x41 or b == 0x43:
+                elif b == 0x41 or b == 0x43:
                     col.append(None)
                     p += 1
                     continue
@@ -246,7 +243,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                     tnull, maxw, tname = 0x49, 4, "Int32"
                 else:
                     tnull, maxw, tname = 0x4A, 8, "Int64"
-                if b < 0x06 or b == tnull:
+                if b == tnull:
                     col.append(None)
                     p += 1
                     continue
@@ -261,7 +258,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                 elif b == 0x0A:
                     n = 8
                 else:
-                    n = 99
+                    raise error_cls(f"prefix {b:#04x} is not a {tname}", record=first_record + r, field=names[j], offset=p)
                 if n > maxw:
                     raise error_cls(f"prefix {b:#04x} is not a {tname} width", record=first_record + r, field=names[j], offset=p)
                 if p + 1 + n > rsize:
@@ -279,7 +276,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                     col.append(True)
                 elif b == 0x14:
                     col.append(False)
-                elif b == 0x43 or b == 0x00:
+                elif b == 0x43:
                     col.append(None)
                 else:
                     raise error_cls(f"prefix {b:#04x} is not a Bool", record=first_record + r, field=names[j], offset=p)
@@ -287,23 +284,22 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
 
             elif kind == K_DOUBLE or kind == K_FLOAT:
                 if kind == K_DOUBLE:
-                    zero, ibase, maxw, tname = 0x06, 0x04, 8, "Double"
+                    ibase, n, tname = 0x0C, 8, "Double"
                 else:
-                    zero, ibase, maxw, tname = 0x07, 0x07, 4, "Float"
-                if b == zero:
+                    ibase, n, tname = 0x0B, 4, "Float"
+                if b == 0x06:
                     col.append(0.0)
                     p += 1
                     continue
-                if b < zero or (kind == K_DOUBLE and (b == 0x48 or b == 0x4C)) or (kind == K_FLOAT and b == 0x4B):
+                if (kind == K_DOUBLE and (b == 0x48 or b == 0x4C)) or (kind == K_FLOAT and b == 0x4B):
                     col.append(None)
                     p += 1
                     continue
-                n = b - ibase
-                if n <= 0 or n > maxw:
-                    raise error_cls(f"prefix {b:#04x} is not a {tname} width", record=first_record + r, field=names[j], offset=p)
+                if b != ibase:
+                    raise error_cls(f"prefix {b:#04x} is not a {tname}", record=first_record + r, field=names[j], offset=p)
                 if p + 1 + n > rsize:
                     raise error_cls(f"{tname} runs past the end of the record", record=first_record + r, field=names[j], offset=p)
-                u = read_uint(rec + p + 1, n)  # stripped trailing zero bytes read back as zeros
+                u = read_uint(rec + p + 1, n)
                 if kind == K_DOUBLE:
                     memcpy(&d, &u, 8)
                     col.append(d)
@@ -315,18 +311,17 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
 
             elif kind == K_DATE or kind == K_DATETIME or kind == K_TIME:
                 if kind == K_DATE:
-                    ibase, tnull, maxw, tname = 0x0A, 0x4D, 4, "Date"
+                    ibase, tnull, n, tname = 0x0D, 0x4D, 3, "Date"
                 elif kind == K_DATETIME:
-                    ibase, tnull, maxw, tname = 0x08, 0x4E, 6, "DateTime"
+                    ibase, tnull, n, tname = 0x0E, 0x4E, 6, "DateTime"
                 else:
-                    ibase, tnull, maxw, tname = 0x0C, 0x4F, 3, "Time"
-                if b < ibase or b == tnull:
+                    ibase, tnull, n, tname = 0x0F, 0x4F, 3, "Time"
+                if b == tnull:
                     col.append(None)
                     p += 1
                     continue
-                n = b - ibase
-                if n > maxw:
-                    raise error_cls(f"prefix {b:#04x} is not a {tname} width", record=first_record + r, field=names[j], offset=p)
+                if b != ibase:
+                    raise error_cls(f"prefix {b:#04x} is not a {tname}", record=first_record + r, field=names[j], offset=p)
                 if p + 1 + n > rsize:
                     raise error_cls(f"{tname} runs past the end of the record", record=first_record + r, field=names[j], offset=p)
                 u = read_uint(rec + p + 1, n)
@@ -339,7 +334,7 @@ def decode_block(const uint8_t[::1] block, const uint8_t[::1] kinds, list names,
                 p += 1 + n
 
             elif kind == K_FIXED:
-                if b == 0x00 or b == 0x4C:
+                if b == 0x4C:
                     col.append(None)
                     p += 1
                     continue

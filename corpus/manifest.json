@@ -222,7 +222,7 @@
     "Bool",
     "V_WString"
    ],
-   "digest": "3b23cdab7509461eb8d8f7ff78c918bdbc8ba4f489b9ab0a9b37e455cd116e77"
+   "digest": "1d95f3e77f8e3286b1280d0a182bc41960170eecc8e121fdc4c963d7d0c9e2b4"
   },
   {
    "repo": "AkimasaKajitani/AdventOfCode",
@@ -1084,7 +1084,7 @@
     "V_String",
     "V_WString"
    ],
-   "digest": "77cbce20f6e988d01809c30d85058005942c3fa6a55182272978b8696a2cc76f"
+   "digest": "5ec06486d988659fdfb632af8cb431d1aeaf7f0c201c56e5653c10ab708b37a0"
   },
   {
    "repo": "ashercurtis/ACCTG522_Labs",
@@ -1994,7 +1994,7 @@
     "Int32",
     "V_String"
    ],
-   "digest": "5d63afc0ac15510a6fde42b4bbe68efa2ffabd00c759c9cde368ec0f6864b6f9"
+   "digest": "67742ea519330b646ee2d2a4985c792c44c9eec4f70c223d089420f53198e097"
   },
   {
    "repo": "PacktPublishing/Alteryx-Designer-Cookbook",
