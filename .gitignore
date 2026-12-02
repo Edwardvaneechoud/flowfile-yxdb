@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Built from flowfile_yxdb/_speedups.pyx by build.py
+flowfile_yxdb/_speedups.c
+flowfile_yxdb/*.so
+flowfile_yxdb/*.pyd
+flowfile_yxdb/*.html
+.DS_Store
+.idea/
+
+# Public test files are fetched by scripts/fetch_corpus.py and never committed: they belong to their authors.
+corpus/files/

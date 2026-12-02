@@ -1,0 +1,75 @@
+[project]
+name = "flowfile-yxdb"
+version = "0.1.0"
+description = "Read Alteryx .yxdb files (classic and AMP engine) into Polars, strictly: a record that does not decode raises instead of turning into nulls."
+authors = [{ name = "Edward van Eechoud", email = "evaneechoud@gmail.com" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["polars>=1.0"]
+keywords = ["alteryx", "yxdb", "polars", "flowfile"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Cython",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/Edwardvaneechoud/flowfile-yxdb"
+Issues = "https://github.com/Edwardvaneechoud/flowfile-yxdb/issues"
+Format = "https://github.com/Edwardvaneechoud/flowfile-yxdb/blob/main/FORMAT.md"
+
+[project.scripts]
+flowfile-yxdb = "flowfile_yxdb.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.8.0"]
+
+[build-system]
+# setuptools compiles the Cython extension (setup.py); uv's own backend cannot build extension modules.
+requires = ["setuptools>=77", "cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["flowfile_yxdb"]
+
+[tool.uv]
+# Rebuild the editable install (and so the extension) when the Cython source or the build changes.
+cache-keys = [{ file = "pyproject.toml" }, { file = "setup.py" }, { file = "flowfile_yxdb/_speedups.pyx" }]
+
+[tool.cibuildwheel]
+# Flowfile supports Python 3.11-3.14; 3.10 is the package's floor. No free-threaded or musl builds yet.
+build = ["cp310-*", "cp311-*", "cp312-*", "cp313-*", "cp314-*"]
+skip = ["cp31?t-*", "*-musllinux_*"]
+test-requires = ["pytest"]
+test-command = 'pytest {project}/tests -m "not corpus" -p no:cacheprovider'
+
+[tool.cibuildwheel.macos]
+archs = ["arm64", "x86_64"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "corpus: reads public E2 files fetched by scripts/fetch_corpus.py; skipped when they are absent",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["flowfile_yxdb"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

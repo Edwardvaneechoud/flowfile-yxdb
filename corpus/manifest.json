@@ -1,0 +1,2805 @@
+{
+ "description": "Public AMP-engine (E2) .yxdb files on GitHub used as a test corpus. The files are not part of this repository: scripts/fetch_corpus.py downloads each from its repository at the pinned commit and checks its SHA-256. records, field_types and digest are this reader's regression baseline (scripts/update_baseline.py); sigilyx_0_4_2 records how sigilyx 0.4.2 read the same file on 2026-12-02.",
+ "files": [
+  {
+   "repo": "ABANISINGHA/Alteryx_workflows",
+   "commit": "d0b92d4f46e79eaea3b2db626465bcefb02bad8b",
+   "path": "Output_Superstore_workflow_5.yxdb",
+   "sha256": "40263690192dcb948e3403cc22399805be448f45f86b6e3250429bef4ed01f12",
+   "size": 11796,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 100,
+   "field_types": [
+    "Int32",
+    "V_String"
+   ],
+   "digest": "0333cccb2c94940b576b1a92911204517125c4617f4b960a91b0c36ce8bf6913"
+  },
+  {
+   "repo": "afnfyz/alteryx_weekly_challenge_filter",
+   "commit": "79436bfffd335a40b236591c4e9f0b53f73a71c2",
+   "path": "alteryx_challenges_filter_app/tempfiles/completed_challenges.yxdb",
+   "sha256": "a81bc23879605a80702ece6cb2c8f760212442176c8490ce391c409cd8f2bfff",
+   "size": 4632,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 43,
+   "field_types": [
+    "Date",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "e856b3ba72c6c171e479c3c9b49f02ccee152419ad1f201b02d51fa8d5b7167a"
+  },
+  {
+   "repo": "afnfyz/alteryx_weekly_challenge_filter",
+   "commit": "79436bfffd335a40b236591c4e9f0b53f73a71c2",
+   "path": "alteryx_challenges_filter_app/tempfiles/templist.yxdb",
+   "sha256": "c3788ecb5c5e284a3a8a1b5bc780910e167dc868d971be5159821460c6be10cf",
+   "size": 11385,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 346,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "b4e8622445205b7412bdb861d29aac8ca8d9703fe2c006e89dbc5659044db516"
+  },
+  {
+   "repo": "afnfyz/alteryx_weekly_challenge_filter",
+   "commit": "79436bfffd335a40b236591c4e9f0b53f73a71c2",
+   "path": "alteryx_challenges_filter_app/tempfiles/tempoutput.yxdb",
+   "sha256": "f0ee048237383eeb47e448bfe487c5f58ee739a15493ff48db12fc29ae976573",
+   "size": 24339,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 346,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "7a41b53757faf93bec452f893a08e3fc6b65ffc703e9de9fe005427f260acfe3"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day01/2015_01_input.yxdb",
+   "sha256": "d2d8f5dbc5f5a0215aa91837e5271fd611752ba34bbaf9a0cf407d294f427212",
+   "size": 3138,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "a75e6c9f91a50f161ef964359a82049a2b4b7121b8d4e32a1efa49c015c0c28a"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day02/2015_02_input.yxdb",
+   "sha256": "1bf4947c9d3b778025bdf986ce201b10db5dd7a058d6c079fee3888898caf516",
+   "size": 5333,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "3d4183d3a0aea598baf69f6894e49a2b8bb075c87a459b5ef64758aa85236e2e"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day03/2015_03_input.yxdb",
+   "sha256": "81bcceb50f035bce9048dac978ff6937314498189ef01935b684bd035aeea3fb",
+   "size": 4512,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "ceaa5af80294809978b32864cb630d3d3cee485ecf40d95130e2f911b78f6ec4"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day04/2015_04_input.yxdb",
+   "sha256": "ff0da08c460430459eafe2b66acfde9bed1f72a410958b8e700aa2e2484cab72",
+   "size": 455,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "7deda6a56af258f021c37068c9e40081d5935765d837d9cf7c9d13f6ddf3710b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day05/2015_05_input.yxdb",
+   "sha256": "eb40dadc09a9fb001f68361629849a43f9c6e146f8e4c3e899e6573454f0064f",
+   "size": 17451,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "aedaee88bf669a38a99ff6d273f4556ea772db3d95ea098c2b9e5fe79e773c65"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day07/2015_07_input.yxdb",
+   "sha256": "6f245c6006146b6092d62ffa7288f9023a26d25d8982029b3a85891f1efccca8",
+   "size": 3744,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "8d0ab25803645796ae3ebb712ec659c4642f33d6c5b04940378052aeca39e7b4"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day07/temp.yxdb",
+   "sha256": "02c9d50f1eae95e43d40f61ded50519d6c950d574d21b534fb6125fcc33382a2",
+   "size": 4527,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 339,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "30bb3e8f52a7021224817c1704b5ebecafb07d96410204258e7fa1c09bcf69db"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day09/2015_09_input.yxdb",
+   "sha256": "16b107369b9fbf224262c33b2058bebbc544f080d7627c7926df48b14852dee1",
+   "size": 770,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "ec43605b59c3c18e4b83be94a6b9f4391bd589a122e89358ef1eb43dbd513d53"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day10/2015_10_input.yxdb",
+   "sha256": "287535bb27e00e7d0cbd24d729ae470e92c87152e612f6327e49fdbae91c03c6",
+   "size": 457,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "b0e0650e4156d2bf12ef146a356ad31999cdffd96660f7852eeda11c9e7ecbd1"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day11/2015_11_input.yxdb",
+   "sha256": "9a5c20336e88675d9d1e97fa485b7ada9bb08cfebf26354e82e455403099757b",
+   "size": 455,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "97c5ceb406314f0f1c17534454417af543ee5f9f8cc752d2ff8b9253e3894d1d"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day12/2015_12_input.yxdb",
+   "sha256": "c049c9dd2a974f64e4039ee2d07a32031e213e4360a2b9b1d8a1638980df6319",
+   "size": 16980,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "3b23cdab7509461eb8d8f7ff78c918bdbc8ba4f489b9ab0a9b37e455cd116e77"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day13/2015_13_input.yxdb",
+   "sha256": "d91c428aa437f43aba8a1ce35e4326a17c96d31c322c9ea8d248856c579340a4",
+   "size": 1138,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "51852c4a5e2791f70ebb9dc977bb4c6ada5aff1aff71bff8bbd7635e6b4556cc"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day14/2015_14_input.yxdb",
+   "sha256": "4756878f100bc77c0edca1fb476ab3ef4f1e4c675d71d0f1b2323aba67a458ec",
+   "size": 725,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "d6f27451cc51ee254baa056ee7788956c91c716341abfd39022e826df0483ada"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day15/2015_15_input.yxdb",
+   "sha256": "b3a58ee7257401dcce83e7358a21f209ea3a7b8abd5a49a603faa08dd986fc84",
+   "size": 658,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "e23cab0976718a6a8df54c03878470aa7f40d3d3b3bbca6d627932df19d199ab"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day16/2015_16_input.yxdb",
+   "sha256": "14f28dcee75c7a4034f9aba0b611fdc84eb57cfb0da2c9eef4458f3bdcd66e0c",
+   "size": 7104,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "8586bdac8b58f2f8e8f261b8629622243e3634a47026cd5c6fab335611e7f6eb"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day17/2015_17_input.yxdb",
+   "sha256": "540ef104d278c44e15092648f6c3a110d1d67ac606435a74907f945e4eb3dd37",
+   "size": 506,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "ebac1ade91c19e52ea90e5e490e87863922f30113246fdabe24e6550c2145c63"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day18/2015_18_input.yxdb",
+   "sha256": "404ad05087e099ca159d4190a30c5e6a7de9314228a68a30fe6fbc5331230992",
+   "size": 4577,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "1efdc8e0256c6cf522df9bb8b945f63057232d3b2718cfdf2e42c266b70199a5"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day19/2015_19_input.yxdb",
+   "sha256": "b73e29e96b9a18584b586eebfab87e32d0a3c60967054f1e3c1085b2139714a5",
+   "size": 1028,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "16cd867757cbedd6a88edfda7c78e0ec8b397caef25f87817e49cba56e5eaf02"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2015/Day20/2015_20_input.yxdb",
+   "sha256": "eb5eb3bdb94fb4924bc9750bfb9d96c6c77d498a3aea9c77835277475483b6f9",
+   "size": 455,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "f3821c40b3f15ac0a612ac6698f304772fd5160c03c1213535df330729483e26"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day01/2024_01_input.yxdb",
+   "sha256": "a2d882c35b0f192644ba98d686f38b85fd037673192e2b9c38d736422f28d731",
+   "size": 10744,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "fbbc795556435b02a6e51af9af7631aab000feb7733785c675017c59a1bf879e"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day02/2024_02_input.yxdb",
+   "sha256": "5c5fe77a32ca58be9316ad1482e847128971c5e4f9f8e7697667e6e7c29745f9",
+   "size": 11627,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "b8bf35320f53c8a592cc16ce48d57d018605117a32c27090ae218dc56023638c"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day03/2024_03_input.yxdb",
+   "sha256": "69627fc6eff02e0b9833a39b0c267bd21c8e72ded18f03b793982048ca3a3de0",
+   "size": 13196,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "458ee6709f9b6fe10e5e709b3b47bff6a237a97bd30eaad9b0e78245ccad194b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day04/2024_04_input.yxdb",
+   "sha256": "64bbd6f6ba868f8834bbb696a48f392d37b8beccf7ed0f8f18fc085699d7916b",
+   "size": 10097,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "0f986549594c3156849cac0ad7d0abdcb911a690541c5f2351b1e8bcce6652f7"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day05/2024_05_input.yxdb",
+   "sha256": "aaa9431b97d7eaff96730f4d115be3b522cdde8b0e0584955e249f5d014695ea",
+   "size": 9949,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "e32a44bf1c13eedd4307485b4d528dd4a4b46a5ee1ad4a902c1321afd104afcc"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day06/2024_06_input.yxdb",
+   "sha256": "29e529806d58e85909d6914b7a794bee3530325b9e51590874078665348af8e8",
+   "size": 3310,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "49f6f41b667ca55c727401e390cbac62384f4f6abc6d5bfb9fef4194bddb7477"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day07/2024_07_input.yxdb",
+   "sha256": "e06a6ca47b29caf57994f3b306b448fd5634d0fdc5517c988a64eea2939288fb",
+   "size": 20261,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "845ff4bdd8cfe171aa8675a192cbf4f72a77c216ca743fad44962e67a8bc19bd"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day08/2024_08_input.yxdb",
+   "sha256": "12fdb6c209cc869a9a725fe80fb6947c06d441c40f3c89d8c0b12d6af841b607",
+   "size": 1131,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "688d4b2084deb16d4ce215827b53234cba69cfb8152e64f61af9b67713076688"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day09/2024_09_input.yxdb",
+   "sha256": "7915381a197d34ab36a171bdc3193b05fe5b9bc5f18d55c4be7ca02da2fc2ffa",
+   "size": 18100,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "1a836a3ab2ff52066ba6afdbbf7704b047e26b5fc58464cc82e4fe29ffe81bf9"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day09/temp.yxdb",
+   "sha256": "baeec5eff8c7702b0d944151f06d75b27391196fb1c84afce73f41cb5d81117d",
+   "size": 210153,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 19999,
+   "field_types": [
+    "Int32",
+    "Int64"
+   ],
+   "digest": "178f0cd07d2a80616f406b59071581971fac0ad56306a5cb137038b46034a14b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day10/2024_10_input.yxdb",
+   "sha256": "96dd999ab7b624f1c51684f9f51ee8d5e3f66d3313ac98f81fd23df0a9407a95",
+   "size": 3019,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "e8c4dcf304500118dcf3384e1ed1aedc95765ab8f2b3d8ed4af4740c686bec8d"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day10/temp1.yxdb",
+   "sha256": "047c97bdc17e74181d00847c30e9ed4786d3ed18fd2eb0f81d6b6335a7c1f495",
+   "size": 3979,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 317,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "590bc02cc2079e43c803c9b057732a617f9cd2ab96c688f4aadc6ea82ebe1c3c"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day10/temp2.yxdb",
+   "sha256": "7eca4c3cb1eeb0ad8e174989dd795d4f7b4127a828a549a8f45cc87162ec320e",
+   "size": 19984,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 2932,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "f615871d2c061452765ad99b791bcdec85104c827dad013d580b77071bde1a54"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day11/2024_11_input.yxdb",
+   "sha256": "0427426b2627648311d7860744aa01ba484a0f78c9061ae749c5ffe518ecab44",
+   "size": 595,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "1c29e62e8fddd8a2cf854edd7bb7476fcd07aa5698c7e6f69304f0e12a026ac4"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day12/2024_12_input.yxdb",
+   "sha256": "41586f7612a7d27b84375e6162536cf5a483855ea0cc200aaef2b12c60d4eadc",
+   "size": 8931,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "9be11fac3c241b2e215ffd95af949979cecb068dfa0ddf33e1f9691def6c9a48"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day13/2024_13_input.yxdb",
+   "sha256": "58ffa514cd66e6562c309e515a8d019b4be557299e303da85697a4e4be60e764",
+   "size": 8332,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "31083a5d009973bcf24de7585896c4ceee80893a3657310746bf1389277f7582"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day14/2024_14_input.yxdb",
+   "sha256": "083cbefe11509f0a08b174fc51cbed8d10f5bdc0c5e5bd71f0ba5624ec919fb3",
+   "size": 5799,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "ea82bef1cbc38cb2c77f6adb6e8e0a601cb88534d4fa92a64a640b663dfb70de"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day15/2024_15_input.yxdb",
+   "sha256": "4f1b1dea78920c999176d63266789654717663fe88083d53284fa87779ef7d65",
+   "size": 11116,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "55ad2649fcaa4fc9477421fd5e401627166338561f16f4f5498e94a3e2be1b9d"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day15/ForP2Macro1.yxdb",
+   "sha256": "3a30f216b753e3ade2f15af6f802d6567327335ef14bde0cd1ba50f6a368cf5e",
+   "size": 81096,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 20000,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "58a8caf1d4827fd1a7c760d4bdc7b6d6089d6a5cd266b85a2508e7c623c9325b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day15/ForP2macro_2.yxdb",
+   "sha256": "b1d89869879c269654c0407ebbda06b01f3453de8d5a7e4407a30982e8fb8f12",
+   "size": 14173,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 2021,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "66bbce9588e735636708868f76ba10f35a86ad3663f8087583b26c9f0726c3e2"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/2024D16P1_dijk.yxdb",
+   "sha256": "56f908509118b791dbf1bca568fe445ea4386dd1b3d46102a56e295236aa90d1",
+   "size": 2829,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 413,
+   "field_types": [
+    "Bool",
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "096ad3c9e6250aa74d7320af4e64b4f6a6abda179f8010324cbf577c612745be"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/2024D16P1_dijk_p2.yxdb",
+   "sha256": "e9943c3fda1b4e3f696fe2fad76dbcfe9a5e8784c7996a9e23bad1980ea26171",
+   "size": 60801,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 14069,
+   "field_types": [
+    "Bool",
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "604cd21090ccddfc3377c8058863e9993597af65f2915081d23a8613a1b18d97"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/2024D16P1_dijk_p2_e.yxdb",
+   "sha256": "37ef36b660a65de4897d4c8c398e51e22d8ddf913ca798aab7f565e03bcb1dae",
+   "size": 1958,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 84,
+   "field_types": [
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "41094a15988c0cc056543e53f09b98e89a8178622b17cae9842a3cdfdef7499c"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/2024_16_input.yxdb",
+   "sha256": "185d1aa9c29c0ffd32d9396010d23cbcc2076e2645ed393ff2bdb6aca345c177",
+   "size": 7389,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "6a3a860c87e34fb07b1719f7cd5c8a6952a1e372bcb13321da407f6605f5bcd9"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/P2_SearchNodes.yxdb",
+   "sha256": "f7eaf44aef0b3269f07cb5c0be05e6d6ea7cac17dd5ab2e413e857e6413c7238",
+   "size": 6080,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 514,
+   "field_types": [
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "751f1ffdd4517d6374c4dfa9ae87815a979b2c2f497a6aa6723c3fafa6525d46"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day16/P2_edgelist.yxdb",
+   "sha256": "5df1743cfcc2e4d67fe6949d7df01f82be71b56bf2ade05951dd38a25ec99a94",
+   "size": 92770,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 7493,
+   "field_types": [
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "af5ab32bc53f542a155cea51de6f198f4ad9f17e621886c01e588b60a43c6bdb"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day17/2024_17_input.yxdb",
+   "sha256": "caa39753763e3987a993e6b4084416666300b612aae67da26fffa42511472b0c",
+   "size": 525,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "cbac7ccfd5257e92503374b1e1ef192c51f23e23d2deca1861399d5f3f5d23c1"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day18/2024_18_input.yxdb",
+   "sha256": "fe52c8565c9368f8f54dd07ddda4805965cb11bd16625a432011d960cf403ebe",
+   "size": 13308,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "03225b3153cb4ee3a5e400e58282fbb5f721a027678062b3862ae40d6900a99d"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day19/2024_19_input.yxdb",
+   "sha256": "b834d2100d6de6bca047fc368afa95cb4e1388b4c418a40813e0786e88967925",
+   "size": 13916,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "35c2c551653bfe230391d5e4fc226a9ac13dc2fa279134a266033a07b496ff22"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day20/2024_20_input.yxdb",
+   "sha256": "005d32f0a1c768cbae8759bd783e3c272d645a4277aa30c5980c824fb9a1c604",
+   "size": 6944,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "34d4d5b8dc25b39cd45b6721cff1b5aab5d7bcbdfe5028ad4f848f85e5ac535e"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day21/D21P2_ite_input.yxdb",
+   "sha256": "20ead3d7394f1c960f225cf403495d418abba020044180acf6b30a4ecdf4c56f",
+   "size": 620,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "e505a272af6d9b5aa3e1b28822a3a5e0b2bc9547a80bee58f2c4fca125f81a31"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day21/P1_input.yxdb",
+   "sha256": "c3991569f65f1558e138b9ecdcd269d9a29eb07a18a5fc6654ef93346a40aef6",
+   "size": 535,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "b2769efa19887151590a482dacfb78f60573309fb354ebe2269a6a15b10448e1"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day22/2024_22_input.yxdb",
+   "sha256": "18b15ba5bf3648a5e0a07b3f4d0d0c0a4ebb4576b98874bb4f3975ffbbaa5b45",
+   "size": 18085,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "db64276d2782dc5610d05c58381dcdd9074738370160bb2cbfd6c49f8688518b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day23/2024_23_input.yxdb",
+   "sha256": "6932356a4490e77039def43fdffbecaf1802b0ad3fe09219c2e1589ef5544fab",
+   "size": 19595,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "529d1d67a21b0e67ac7def3b4b3fb83dda498d60b1d082f135769724bb604c88"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day23/day23_1.yxdb",
+   "sha256": "02b28823218ff7637cbcec3fe6145527bbca18725ab88dc0989a6653932c5f17",
+   "size": 338,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 0,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "0d19f07c8d911b4c7285fb047c6e7c96baa1b0c1968dd771fdb41bba73641d72"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day23/day23_2.yxdb",
+   "sha256": "dd016f78e6d2eacab67cc973ee0f59470af5a4acfbeca78e8ede6d5e0437f363",
+   "size": 39164,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 6760,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "341e0094f6c15e5da5279c645456f18b0d9f8b8f4950552a706ec30ad56a5da3"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day24/2024_24_input.yxdb",
+   "sha256": "1e42843ed5a561046d83ae429d089e53570bdc5de8b6c5645c10a0bd8d444d3d",
+   "size": 3870,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "1998e107d8fa4a1d71669dd54719019d4905e6d055d36ef76c28232543da442b"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2024/Day25/2024_25_input.yxdb",
+   "sha256": "389cc48715dcd494dbd5ee5c7f5285b4aad59f79b6a993c36d50c8209a3e95d1",
+   "size": 7792,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "4a444f3934ae3902412713f98ff5dd6c1935a2c88e62f1f350aa21ec33e596df"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day01/2025_01_input.yxdb",
+   "sha256": "315cabea2e0c1433726248c644e270afc0c9d554ffdc3ab0fc0a7f229c62d847",
+   "size": 10556,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "2877aef16d1f8c230a1efebc9524d3d209da827f1c572e5bb6d5597e5f3e28d9"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day02/2025_02_input.yxdb",
+   "sha256": "3461e5469cc3f5223df52466f88c2dd1eb20cf3b06a9ef200ab4b2a39dc20006",
+   "size": 893,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "cff9f0ed555988237638588ce188842b09e22fcd33ed67b1c7b67d582c4b99e2"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day03/2025_03_input.yxdb",
+   "sha256": "ccccff2c5e2aabe250bf8d21ec329f9b79f1e76f91087beaf04249d62fe8bf4c",
+   "size": 14250,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "241745e24452a1cd442cbeddb92310ac90396e40d9faa14fa24f0328824e24ee"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day05/2025_05_input.yxdb",
+   "sha256": "c3284b36a210b9ae2d0dd5948c77fb127937d9a7e778dddbd792957f56914ff1",
+   "size": 19239,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Bool",
+    "V_WString"
+   ],
+   "digest": "34fa93bde2e6b6a367eee4706c60a9ee90db3290feb176305de159e58f26bf31"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day06/2025_06_input_actual.yxdb",
+   "sha256": "8ad6f216ef4b2460c16afcbd047ef173270dbc89fb223e603cff916133ae2a92",
+   "size": 12389,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "21cc30a85a57f92e8565fb543857f0624f857f4b852b76a198fd5fea7a1ca8aa"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day07/2025_07_input_actual.yxdb",
+   "sha256": "b85dfe922028b0759aa039ba4da3e1a2d717b757ae75a0e9fffb9f1addde5a65",
+   "size": 3066,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 142,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "d03bbba607672667696e97cfce39afe8e7b9a13e91b7475f14d21726572edeb1"
+  },
+  {
+   "repo": "AkimasaKajitani/AdventOfCode",
+   "commit": "658bdc3a3ffc18e436bd4816259ba8adee3b9e47",
+   "path": "2025/Day08/2025_08_input_actual.yxdb",
+   "sha256": "4d2489fa47306f64c80d187d4dc4609e0c7f54d2deb2a3e48cc5503d490fbdeb",
+   "size": 16809,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1000,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "b0d700cd6d31eb02f412ee04b430bd96dabf5aa2453bbe8d10425c956b5da3e3"
+  },
+  {
+   "repo": "AltonDsouza/Alteryx-Challenge-482-",
+   "commit": "53d39122700c4b757ea2da6d3c9d9473853a8625",
+   "path": "Challenge482_start_file/Outputs/Q3_Answer.yxdb",
+   "sha256": "156376ee57ddc063571b5af41dc6000db4433596f0934c3c7c33bf884503246d",
+   "size": 63078,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 4758,
+   "field_types": [
+    "Double",
+    "V_WString"
+   ],
+   "digest": "76277c8e949d59be9872ea9189017d19e2124256c06d975d3685d63d183debde"
+  },
+  {
+   "repo": "ANBadawy/Alteryx_Project",
+   "commit": "880e62bfcf224c75ef1c21f16a204f5811f03595",
+   "path": "Headway_Alteryx_DB_Task_AliBadawy.yxdb",
+   "sha256": "83b034730634ed0a81b95eabce6b928c3d67f69113487eed6030d8491b7437f8",
+   "size": 704,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5,
+   "field_types": [
+    "Int16",
+    "V_String"
+   ],
+   "digest": "27bfe9a0d9280d5cc0c7047c709eaf4ba7c3eefe0d513a26ba0dacb26bee2e00"
+  },
+  {
+   "repo": "ashercurtis/ACCTG521_Labs",
+   "commit": "643723caaad41aeca879f817cb713fdecf4c35b3",
+   "path": "Class06and07_Pcard/pcardSmallSampleClean.yxdb",
+   "sha256": "6aa39e917c094ac11f3dddd6155d9c1fc4fc6d966d5913a1aa53b232ae887f14",
+   "size": 60907850,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1012364,
+   "field_types": [
+    "Date",
+    "Double",
+    "Int16",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "065795fab5570f1ea314d63713308522e0012129f374d3f0a4a940e3d6df0a72"
+  },
+  {
+   "repo": "ashercurtis/ACCTG521_Labs",
+   "commit": "643723caaad41aeca879f817cb713fdecf4c35b3",
+   "path": "Class20_FinalProjectHelpers/1 Extract MDA/extractMDA_item7.yxzp!/_externals/1/Tesla_10K-Alteryx.yxdb",
+   "sha256": "bc3eeda4369c0211700621a2b91ce9875595ba003d7695f31692b0468f87a2dd",
+   "size": 3443255,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int32",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "77cbce20f6e988d01809c30d85058005942c3fa6a55182272978b8696a2cc76f"
+  },
+  {
+   "repo": "ashercurtis/ACCTG522_Labs",
+   "commit": "835137b13137026e4f7e632e02d3c9900e867d3d",
+   "path": "Class08_sentiment/parsedData.yxdb",
+   "sha256": "4d51932b12f5aae5f5ace6ec55a46948128a84ca428c893ee3ec5fac687bf161",
+   "size": 22357999,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 26751,
+   "field_types": [
+    "Bool",
+    "DateTime",
+    "V_String"
+   ],
+   "digest": "89cd320501423d5a8b4e525fe6c9cca1d53ef35f411b204145811ed51980d969"
+  },
+  {
+   "repo": "ashercurtis/datasets.io",
+   "commit": "2f053c1d66bfef122bbff889641499f087c32eb1",
+   "path": "ACCTG320/datasets/11_financial_cases/02_disclosure_case.yxzp!/market_data.yxdb",
+   "sha256": "6439182c1786b99fbe3725ffdc28853d129791ad53c1168319bced80f2631989",
+   "size": 24369982,
+   "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 1328524,
+   "field_types": [
+    "Date",
+    "Double",
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "c900c8c261acd2d51cec9efa507e8f503901419f74d5a978f1dde82cd77e9d7a"
+  },
+  {
+   "repo": "ChrisDataBlog/Alteryx-Inspire-2023---Design-Patterns-for-Testing",
+   "commit": "0a9e60c9e555ba9901a9580752f93aa131a12f11",
+   "path": "Model Schema Example.yxdb",
+   "sha256": "9d54553de8e34bfb501233ce419ddb13281f0d4be6d39994abf07f8f75486d45",
+   "size": 442,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 4,
+   "field_types": [
+    "Date",
+    "Int32",
+    "V_String"
+   ],
+   "digest": "103553b063e08ca45809a5c381c65bd6190d8e20d24dcc4d352fbb2e17947236"
+  },
+  {
+   "repo": "ChrisDataBlog/AoC_2024",
+   "commit": "7381a634e93e3f5e5e2637464bc188f92e35e576",
+   "path": "Day6_start.yxdb",
+   "sha256": "875bb3399ed4acc8b7c7f12f4b32b842a8e6a9962ea560fe35010967ee788cc3",
+   "size": 534,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "46b5463e8226007df38483768a7cd8096da28bb16c0490a3c8b07cd751dce835"
+  },
+  {
+   "repo": "ChrisDataBlog/AoC_2024",
+   "commit": "7381a634e93e3f5e5e2637464bc188f92e35e576",
+   "path": "day6_map.yxdb",
+   "sha256": "0016c205e7983f71438dcbd22101cdf559a0b3dcb7640e9d13db7c6aff535d48",
+   "size": 69640,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 16900,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "02aef7172ae360daba70c5fcfb8df8834d15712feba5b5c7bfd04d452ce98663"
+  },
+  {
+   "repo": "ChrisDataBlog/AoC_2024",
+   "commit": "7381a634e93e3f5e5e2637464bc188f92e35e576",
+   "path": "day6_valuestotest.yxdb",
+   "sha256": "0eedd7360cdf94c29d682d8d6bc1168f680bb24c31eb051f0e1127de12721db9",
+   "size": 7119,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1011,
+   "field_types": [
+    "Int32",
+    "V_String"
+   ],
+   "digest": "5ed8261680ad273983b8a0643a8414d32da5b819a89f6626dd00784232cfb75a"
+  },
+  {
+   "repo": "daiphuongngo/Alteryx_Challenges",
+   "commit": "713291e6a2c449bd290e6f6b003cab2df8e1922e",
+   "path": "Core_and_Foundation_Levels/Challenge #335 Movie Decisions.yxzp!/Input335.yxdb",
+   "sha256": "a674bd1e545fa834b18b46e983f55dbf7b841d15017d44ec15eac65d7255bba4",
+   "size": 45403,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1000,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "802dec405b99548e607b8f0a1b1d70ea23ca095dc223a921663ad70bbec17669"
+  },
+  {
+   "repo": "DataNaija/Advanced_Data_Preparation_With_Alteryx",
+   "commit": "6e17d84b5c4495232c55004503e994108ec83a8d",
+   "path": "Property Sales Summary.yxdb",
+   "sha256": "bfd29cb89eb2fa9f8bc33f4638b42bac45a1ffe5ec0fa972747d79d776380b45",
+   "size": 7959,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 250,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "dbdb2b2d757bcfb002444260e01eb1a3b23c3836548c186400722a6391eeebab"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/FN BY TYPES.yxdb",
+   "sha256": "261693ab15a1a05f1afe484eb21e47568f1dc2aeb6b7059111975180bf81563f",
+   "size": 391,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2,
+   "field_types": [
+    "Int64",
+    "V_String"
+   ],
+   "digest": "056a045863d0c9971e25d2711a846a724bafcd3a70fd7a618ad68ff4730be33b"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/FN WITH NO SOLD MATTER.yxdb",
+   "sha256": "8a90e3079a89b429de4e930b5f4a72f06018a830d70e70df4f227c5ff322fdf8",
+   "size": 284,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int64"
+   ],
+   "digest": "4c07b12cb1d5a6d469e157686e0185c656448018402882e6942b0e8eb07f150f"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/FN WITH SOLD MATTER.yxdb",
+   "sha256": "d9d69b2fdb01a9e2acf69bcf6d404843826b5581ca8888d44deca4ece23af056",
+   "size": 277,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int64"
+   ],
+   "digest": "75b7a9602073d15c458f196b35a1b861eb5b5040e18528ff7b62647a22ade6e0"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/TOTAL FN.yxdb",
+   "sha256": "0e77f6c40341151566395de5b337c412c58c91e0cf52051e24d60a7cc9901d90",
+   "size": 347,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Double",
+    "Int64"
+   ],
+   "digest": "bacc988a6719f77e004779e45f9f32408b3318878f9ff32b31de3d186f403435"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/TOTAL FP.yxdb",
+   "sha256": "292993299d7d9d9f914de39488c290d97230d575d19b8a4dba97392f54c29683",
+   "size": 231,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 0,
+   "field_types": [
+    "Int64"
+   ],
+   "digest": "308eaf33580535656059525dc84e312b0b03d86f3ed3b9f664c38c76ec78c5b1"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/TOTAL VN.yxdb",
+   "sha256": "fbc5b83fd88256eba152f79afe1811795b6e585831fc65225697dbcd681c8530",
+   "size": 268,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 1,
+   "field_types": [
+    "Int64"
+   ],
+   "digest": "8f00970c8d4e98880cdbe0051e00a06f3d5a3e69f584bed62c629545877c4e78"
+  },
+  {
+   "repo": "doriantino/Audit_Fraude_Bancaire_Alteryx",
+   "commit": "f141799439d2c501deaa7e7fe6a11e8b96599a9f",
+   "path": "OUTPUT/TOTAL VP.yxdb",
+   "sha256": "a4da00172b896d7d53ddc6ea689ce61fe2446e962554ae8739257c0870cfcf6c",
+   "size": 265,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int64"
+   ],
+   "digest": "ddca4421f02df378bca0747607b202b40dcd6dfd9a6fd11ec3a1b069c7ee13ee"
+  },
+  {
+   "repo": "enso-org/enso",
+   "commit": "d1a2997be820108f1f016afc95a7044c8568b0fd",
+   "path": "test/Table_Tests/data/yxdb/ampdata.yxdb",
+   "sha256": "8df7a129048d7d098ae88799cd6cdf83ecf04d636045569c0dd16e1236322fc1",
+   "size": 124195,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2020,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "a30456e90cdb00aa0d5abde09e31d3121e87670744ff43e06ce67b0866ed6393"
+  },
+  {
+   "repo": "etiennebert/forest_club",
+   "commit": "14f6dca91bb75d0078c8ec8bb29fc8b2492f9d9a",
+   "path": "1_Data/1. HILDA data/3. Split_AEZ/A-4_aez_global_grid_polygons.yxdb",
+   "sha256": "9de9cb9d70664e169f6813734224e9cd2a9b715c0c8934a520d3ae77d1144ebb",
+   "size": 3000023,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 21025,
+   "field_types": [
+    "Int32",
+    "SpatialObj",
+    "V_String"
+   ],
+   "digest": "05ef9a546cf47e9b0ba621ba75516bc814a6a53085ecc998d465fd02549032dc"
+  },
+  {
+   "repo": "etiennebert/forest_club",
+   "commit": "14f6dca91bb75d0078c8ec8bb29fc8b2492f9d9a",
+   "path": "1_Data/1. HILDA data/3. Split_AEZ/C-2_HILDA_V_2_1_State_GTAP_AEZ_limited.yxdb",
+   "sha256": "b06b54bf232f0e7889bd6bad96a45dde952aa0b95aeb721f63d6a19fd4db19e5",
+   "size": 38363,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 3407,
+   "field_types": [
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "9b47cdaa6d1cb5137a61bac0e44480483ef97c36b486a37e29638500dc2b7bb3"
+  },
+  {
+   "repo": "etiennebert/forest_club",
+   "commit": "14f6dca91bb75d0078c8ec8bb29fc8b2492f9d9a",
+   "path": "1_Data/1. HILDA data/3. Split_AEZ/C-2_HILDA_V_2_1_Transition_GTAP_AEZ_limited.yxdb",
+   "sha256": "dec8f038dcce4a07ea425f8711c967134c4ccc31300cd51bc38d824f7730cae2",
+   "size": 133847,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 11332,
+   "field_types": [
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "dd4e02605416174c2e7108b00fa1cfd9eece143a69254e1c1e1b6fa49feb70ec"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 2 Alteryx for Excel users/Section 3/Section 3 WF.yxdb",
+   "sha256": "4c2d1c7808474532a5863868dcccf2df546d1d114918f57ca3133fd3f52fa29b",
+   "size": 21856,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 302,
+   "field_types": [
+    "Double",
+    "Int32"
+   ],
+   "digest": "420fc272c3b562547197ca113e53034fcc067282d1bf69647cd9004c7a6b3713"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 2 Alteryx for Excel users/Section 5 WF.yxdb",
+   "sha256": "acb2cc69c41098be0bc805a12143a7908bcf50eb9631cd6ed4bd4f863fd1ad20",
+   "size": 88472,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2678,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "4c71c8c644e101be3642441613fbee66a679fab42215f9a91738be9f0cdb760b"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 4 Alteryx Designer: Zero to Hero/Datasets & Workflows/EPL_2018_alteryx.yxdb",
+   "sha256": "95876acd7f6252c8d80760dbad3a2f018b58a58aca515c493c44369e02722cd2",
+   "size": 2265,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 21,
+   "field_types": [
+    "Byte",
+    "Int16",
+    "Int32",
+    "String",
+    "V_String"
+   ],
+   "digest": "e9b58ae691276f3b46cc2d14988c8d1f1ada50e92f8514a9f1748bc84b51f1c2"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 4 Alteryx Designer: Zero to Hero/Datasets & Workflows/Forward Positions.yxdb",
+   "sha256": "c2dd7e04f3f3f55d0b2fe3401057db07f4096f9171786f37af6c5cb28be6bfc3",
+   "size": 5750,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 82,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "2f1e1e9116840fcf8ea6842b3d3b57bb602fc3dafd7c3ace4fce772417df48a1"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 4 Alteryx Designer: Zero to Hero/Datasets & Workflows/Top 3 Players.yxdb",
+   "sha256": "5ae0e644c1f834f15e26e20ef84f4711892d0948c663bab4b13751fff653437a",
+   "size": 2102,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 9,
+   "field_types": [
+    "Byte",
+    "Int16",
+    "Int32",
+    "String",
+    "V_String"
+   ],
+   "digest": "9c85211b7d60a6575ee6a14972070f6415b7476ec1e237b99f243ef772c6d1b1"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 4 Alteryx Designer: Zero to Hero/Datasets & Workflows/Union_Tool_Output.yxdb",
+   "sha256": "c827410d278c6752212b0c9b9d5671684b01f57180ad66293ba847236d7a663f",
+   "size": 4428,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 100,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "0125f92c7230ba1a47d54c135c78d46adf0b1d70838cd0ef12530d2549e9a4e0"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "Alteryx Designer Core Certification Mega Bundle/Section 4 Alteryx Designer: Zero to Hero/Datasets & Workflows/basic_customer_first_purchase.yxdb",
+   "sha256": "5c411cf4cc2594300ee087f83f9b89ae5667b8a1ccadc5a48a6f403d0cacd9bf",
+   "size": 352,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5,
+   "field_types": [
+    "Date",
+    "Int32"
+   ],
+   "digest": "cd6b4863bbde5d65b036e4cd5aa9b1ddbe42398b09d9b844ff389b4c248e016e"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "dynamic_dates_with_Tito/DYNAMIC date.yxdb",
+   "sha256": "88967def92b49e2a7a9f34f8aee76079a2dc405f8aa43916bf14d99e7a53afc2",
+   "size": 30379,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2319,
+   "field_types": [
+    "Date",
+    "Double",
+    "V_String"
+   ],
+   "digest": "3cffe09a3b0942f19ab44f507104800e04a2b94dcaadb4b6ff003d11915ac2a0"
+  },
+  {
+   "repo": "FL-Marine/Alteryx-Work-Flows",
+   "commit": "717a969161e31ecdc58cec50e7e95cf74c99f7e2",
+   "path": "my_first_workflow/Results_YXDB_Output.yxdb",
+   "sha256": "509752a5113603749768e443caf9c35432c444618e66717e088eeb045136cc96",
+   "size": 52055,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 3721,
+   "field_types": [
+    "Date",
+    "Double",
+    "V_String"
+   ],
+   "digest": "3e61e7cf24e67e69981397103a622b652776233011c65abd37f8ed72075ec5bd"
+  },
+  {
+   "repo": "gaurangg123/electives_repo",
+   "commit": "6b16e16e774bf2d87a1e3afc0357ff77788efb44",
+   "path": "Big Data Visualization/filteredmobiledataset.yxdb",
+   "sha256": "4837c26fd2268b81e703b74a34952bcc8339e8f3fa5e828756a22fcd4a07f77a",
+   "size": 23750,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1512,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "70c898738a47ef088377de278f3f7fc9334f7e5df31985a0be971c7d0bdf21e2"
+  },
+  {
+   "repo": "gauravXddd/Alteryx",
+   "commit": "f6f34e426c4f395314f3ce9a59c1db95627385cd",
+   "path": "Epson/Edit_row.yxdb",
+   "sha256": "8b89e6719ae20a32b8bf6c5d2ba62da98f6d2ece674e8820cf0d2f86cf4d216e",
+   "size": 3613,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2,
+   "field_types": [
+    "DateTime",
+    "Int16",
+    "Int32",
+    "V_String"
+   ],
+   "digest": "3580dbdef84428ea263f96965bb1371467308a88bec3d1d0a5a03d70cfc4e398"
+  },
+  {
+   "repo": "gauravXddd/Alteryx",
+   "commit": "f6f34e426c4f395314f3ce9a59c1db95627385cd",
+   "path": "Epson/Select_cuts.yxdb",
+   "sha256": "05f6e1a92b1fdd909d4dcf13b0a6e6f9cd6f0fa93e23c6ccf000f22d28192933",
+   "size": 690,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 6,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "128fb2c55591f1382aa0b432f174c64c9b858a6708c1e92ebc1a5f8a5ced96b3"
+  },
+  {
+   "repo": "gauravXddd/Alteryx",
+   "commit": "f6f34e426c4f395314f3ce9a59c1db95627385cd",
+   "path": "Epson/edit_buffer.yxdb",
+   "sha256": "c14482bc27b10cf54b0097799dc29d7ff9873f74aa63740c9be4f877fac40c58",
+   "size": 625,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "bb34ccfeca4b059649566e0cbce81abe7598e819b3cb1a5af0d005aaa4a29803"
+  },
+  {
+   "repo": "haani1224/SECPH_C8",
+   "commit": "bfd7f4b88babbd4fd2af4bf2c076594a49e5dcfc",
+   "path": "semester6/business intelligence/lab/Lab 2/clustering_input.yxdb",
+   "sha256": "d6b0f34220fba4581f484477893b8c5b6d82b76eba26445870a5a5e2036b6921",
+   "size": 28417,
+   "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
+   "sigilyx_0_4_2": "same values",
+   "records": 298,
+   "field_types": [
+    "Double"
+   ],
+   "digest": "fe91ded0594e80a32daa7b5b635dab11501d623b3967ea46575bbe528e328b06"
+  },
+  {
+   "repo": "haani1224/SECPH_C8",
+   "commit": "bfd7f4b88babbd4fd2af4bf2c076594a49e5dcfc",
+   "path": "semester6/business intelligence/lab/class_lab/MasterListRestExpen.yxdb",
+   "sha256": "57002abea2489879d4e42ee596d141c431efc89fc264c619fe434a948fbc343c",
+   "size": 37726,
+   "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1426,
+   "field_types": [
+    "Double",
+    "FixedDecimal",
+    "String",
+    "V_String"
+   ],
+   "digest": "4b5c982107d3661c28ea153e31f971b3e10e346284c379e6dac35a39bed4ebcc"
+  },
+  {
+   "repo": "haani1224/SECPH_C8",
+   "commit": "bfd7f4b88babbd4fd2af4bf2c076594a49e5dcfc",
+   "path": "semester6/business intelligence/lab/class_lab/Superstoredb.yxdb",
+   "sha256": "093f1ae6ae45170f24c5e343575001955e14e8eb0f0bae4a150db4f36ec85046",
+   "size": 1652786,
+   "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
+   "sigilyx_0_4_2": "same values",
+   "records": 18319,
+   "field_types": [
+    "Date",
+    "Double",
+    "Int16",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "5bf2bc83e99d689838fcdb9f63214e3e8a5ee2422177b84fd92d860f919e06be"
+  },
+  {
+   "repo": "habramsohn/MSBA-Portfolio",
+   "commit": "ba264c63d0c49749dd9e14513dbb41e684f62280",
+   "path": "Analytics/EHR Data Transformation.yxzp!/Task1Output.yxdb",
+   "sha256": "28e62a8dea1355f387a7cf89eecf384886c154afa211978bde2577bd3fe1ea05",
+   "size": 1110866,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "reads negative 2-byte integers as positive",
+   "records": 13101,
+   "field_types": [
+    "Date",
+    "Float",
+    "Int32",
+    "Int64",
+    "V_String"
+   ],
+   "digest": "f222386562d0690db5fb698186dc6164e1a7dc0a4af7bafc1fbb9cc65e8522d1"
+  },
+  {
+   "repo": "habramsohn/MSBA-Portfolio",
+   "commit": "ba264c63d0c49749dd9e14513dbb41e684f62280",
+   "path": "Analytics/EHR Data Transformation.yxzp!/Task2Output.yxdb",
+   "sha256": "7dfb79432fde920670425606f24229afd713e82e165875469814cd917faf76c3",
+   "size": 222070,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 5738,
+   "field_types": [
+    "Date",
+    "Float",
+    "Int32",
+    "V_String"
+   ],
+   "digest": "2281661fa594082c7482b7ab9fd7146c3fae74a30e5409eb1aedb33f8a4c6d4d"
+  },
+  {
+   "repo": "habramsohn/MSBA-Portfolio",
+   "commit": "ba264c63d0c49749dd9e14513dbb41e684f62280",
+   "path": "Analytics/EHR Data Transformation.yxzp!/Task3Output.yxdb",
+   "sha256": "7ab36db86d50b3aec6ec6620a3098a8c8b1a9fe031dd7b87359e4d3816cea66f",
+   "size": 318764,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 5738,
+   "field_types": [
+    "Bool",
+    "Date",
+    "Float",
+    "Int16",
+    "Int32",
+    "V_String"
+   ],
+   "digest": "c0ac12df1bcb50187841f4b75bdc6765d6fee2d413964ac7b96f4fe3c5e88b9b"
+  },
+  {
+   "repo": "hnamtraan/Datacamp_Alteryx",
+   "commit": "b80a387d407f5608a8e020a18a7072ff2c12e051",
+   "path": "2-Data Preparation in Alteryx/Datasets/NYC Neighborhood Summary.yxdb",
+   "sha256": "c47d2db646cc237b60fcf31ee0064ccfe00e84042c050eec6fffaeb2ba8d29d4",
+   "size": 7941,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 249,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "8bf1255f994382186b31a19ecb998c4f66b9254405d432a1a9afc9e8185bbd1d"
+  },
+  {
+   "repo": "jarrodthuener/AdventOfCode",
+   "commit": "3a849affb8906e39dc07aadccfaa887d4b944e23",
+   "path": "AOC_2023/BaseA/Day8_FullCycle_Summary.yxdb",
+   "sha256": "244496a4427c478aa0fc65c7d7009dc3959643d501b82f36785333e069ccb067",
+   "size": 6593,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 798,
+   "field_types": [
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "614594c970e09711d16ac604e429bbc0b7bf4ef641ffa2480778b462998e39e5"
+  },
+  {
+   "repo": "jupiterbak/Zurich-Alteryx",
+   "commit": "93e8b886f7a865523e657b7eb5f2b2ad0dff02e6",
+   "path": "XGBoost-Model.yxdb",
+   "sha256": "e1157c95e5a1d5dc020029fa3bd7712a108404d1a1c67cc88d58843c48e467b7",
+   "size": 81046,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Blob"
+   ],
+   "digest": "c980d7a076003b884a54a876cf3ccc4cc89e226716d3bff5255eb6c98a6ce374"
+  },
+  {
+   "repo": "KOdoi-OJ/Capstone-Project-Combining-Predictive-Techniques",
+   "commit": "baa8060235078ccbac51e89aa8c6124d7e061854",
+   "path": "workflow outputs/Task 2 - New Stores with Final Clusters.yxdb",
+   "sha256": "57a7619be2b44cb7a7cacbafd964852f780f7e9694b00d48bfecd61b6a3db3d1",
+   "size": 1191,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 10,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "548e721fa007a7ce3a9f6743f0740848f80313eb84e006d556f335950d2a7682"
+  },
+  {
+   "repo": "KOdoi-OJ/Capstone-Project-Combining-Predictive-Techniques",
+   "commit": "baa8060235078ccbac51e89aa8c6124d7e061854",
+   "path": "workflow outputs/Task 2 - Number of New Stores per cluster.yxdb",
+   "sha256": "054a6a93e80899ba3ee529a74db336fa7063d932803bef74167fbc10a57391a7",
+   "size": 514,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 3,
+   "field_types": [
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "31db309fec40145403c9f0c3f313cbc0b8333229bc32e2c1c9643dc4f8bed5ab"
+  },
+  {
+   "repo": "kumarritik24/Sales-Performance-Optimization-DC-Industries",
+   "commit": "8d8e77e0fccdf53d44b41c6202330dab643ecef3",
+   "path": "answers/Order Data Complete_backup.yxdb",
+   "sha256": "c07530fe89c5b1ee572eb66dd57998247176dd79070eefba3fe869b6270d7c1f",
+   "size": 47203,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1500,
+   "field_types": [
+    "Date",
+    "FixedDecimal",
+    "Int32",
+    "String",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "a9ea7e190be98c8d67c084e6f6938aec18b2acb2ad6b1f3e3029f1b0230bf315"
+  },
+  {
+   "repo": "lalithabhupalam/alteryxdatathon",
+   "commit": "f276d7a1d57b8cf57dcd0c146ffdd16dd8f75833",
+   "path": "PGA (1).yxzp!/Individual Hole Difficulty By Season.yxdb",
+   "sha256": "388286a3d868b0c295ac4a96177d6fc4b237dff016c3a3d99175af2c75feada1",
+   "size": 151134,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 4986,
+   "field_types": [
+    "Byte",
+    "Double",
+    "Int32",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "15c2b840e5b4834203324600650babfbe43798df0656b660c0f8f49b778cb647"
+  },
+  {
+   "repo": "lauyeewen123/UTM_CourseWork",
+   "commit": "5f0cd48d31b75a24bc374bbf277c8f5b93bebc14",
+   "path": "Year 3/Sem 2/BUSINESS INTELLIGENCE/Lab Exercise/SuperstoreCom.yxdb",
+   "sha256": "660e0671fbc915e4fafd5da7db6a0d767ee9397f4d6b6d84091eeab9d78235fb",
+   "size": 788389,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 12420,
+   "field_types": [
+    "Date",
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "f05e3eb1432500f7d8e691d18f8fdc756d05c1e3f4872ed559a642794fbe2c45"
+  },
+  {
+   "repo": "lisahitchlh/Alteryx",
+   "commit": "2c1ceb3d886e6a6170c6c25f29765a3df5e4ac22",
+   "path": "Alteryx Weekly Challenges/450/450_solution.yxzp!/Gulf_of_Maine.yxdb",
+   "sha256": "3995300f84054fb97dd0eec93e3d9fd11550d1bcde51dcfcc0e0a9a8db995a38",
+   "size": 461519,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "SpatialObj"
+   ],
+   "digest": "ebb94fe0cc3d73184b4a9240b39612eb6f9c27456e60c5a4925794cc70a8d1b1"
+  },
+  {
+   "repo": "lisahitchlh/Alteryx",
+   "commit": "2c1ceb3d886e6a6170c6c25f29765a3df5e4ac22",
+   "path": "Alteryx Weekly Challenges/450/450_solution.yxzp!/Maine_Counties.yxdb",
+   "sha256": "e50b34380767529b8689d1e09c041e6acb4d7bd4e43f2f403ef064b4dc0365d2",
+   "size": 8366626,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 16,
+   "field_types": [
+    "SpatialObj",
+    "V_WString"
+   ],
+   "digest": "d37f81bf58658050e53393b857ff2351837bd0f005a0bf093a8e77f44a445c22"
+  },
+  {
+   "repo": "lisahitchlh/Alteryx",
+   "commit": "2c1ceb3d886e6a6170c6c25f29765a3df5e4ac22",
+   "path": "Alteryx Weekly Challenges/455/455_solution.yxzp!/Output_Graph.yxdb",
+   "sha256": "6e55cea03775f6e8b294a489dab1cec15967413ea1deaacb17d0f0907f63f9a4",
+   "size": 6458,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "6e35b9d958d77762a9de61939fd4e6f5ddd54021562008023bb18e0e9492fa02"
+  },
+  {
+   "repo": "loonyuser/linkedinlearning",
+   "commit": "6a314c705eb355a77988ed07e026e714aa44f2d4",
+   "path": "Alteryx for Financial Services/chapter-04/clustering_data.yxdb",
+   "sha256": "d3b54fa3a7d9e405ebf4787076db2fb15652fb8f2e3c7bc3dcebb2a3fb541856",
+   "size": 159066,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 9633,
+   "field_types": [
+    "String",
+    "V_String"
+   ],
+   "digest": "dbe3aba3ac30553f95f913beac61f65476f5a426ae21ec6ba92a1007417f5ad4"
+  },
+  {
+   "repo": "MalavikaKatta/Blood-Cell-Classification-Alteryx",
+   "commit": "dcf77e07fcb6caa0ed50fcf2a13f2c6bc04cca2e",
+   "path": "blood_cell_holdout.yxdb",
+   "sha256": "5d58f1440e8773d8dec3bc3179cb48afd02547f144cefa5e9aee1110dcc27c2c",
+   "size": 3764097,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 12,
+   "field_types": [
+    "Blob",
+    "Int32",
+    "Int64",
+    "V_WString"
+   ],
+   "digest": "55b502f4b2408fee44326e978a5c01b0d1e24fc15720b8db3e88b42cfdf77804"
+  },
+  {
+   "repo": "mishramayank24/Approve_loan_or_not-using_alteryx",
+   "commit": "c4b025363c0acd4335646b1c427f844d0b773f93",
+   "path": "output of random forest.yxdb",
+   "sha256": "b797b50d13ed4b497afacee218a85111ccef11872f0db7444c785b62f770f71f",
+   "size": 450649,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Blob",
+    "V_WString"
+   ],
+   "digest": "0499ec61d53ef7fd1c8e76d87c6307011a0831cd08ae74ec880c4726bf447250"
+  },
+  {
+   "repo": "mishramayank24/predicitve_analytics_using_ALTERYX",
+   "commit": "21a8da927a5495d86499e8838801ebacf151e901",
+   "path": "cluster task1 output.yxdb",
+   "sha256": "0ad2c3ed864fd2014f602d4bde75483f7fee3f036b3dd14554ffaf97abc3e9c0",
+   "size": 5348,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 85,
+   "field_types": [
+    "Double",
+    "Int32",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "60a2bfe4862979d7f6121764e8dce5bcffe327abf8c99e62a77223b25752a023"
+  },
+  {
+   "repo": "mishramayank24/predicitve_analytics_using_ALTERYX",
+   "commit": "21a8da927a5495d86499e8838801ebacf151e901",
+   "path": "new store cluster.yxdb",
+   "sha256": "cba941f4c634071a81ab9c41f36374ae5a19c66075e299fd139124b4a09900cc",
+   "size": 621,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 10,
+   "field_types": [
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "0b735e2ba454cd4ff1fd86feac70a89b0404bc605bcb8faae515a7731b02e9a9"
+  },
+  {
+   "repo": "MOHAMMADALI230/NovaKart-Profitability-Analytics",
+   "commit": "66f007db3ffaad0c36710342b7712178bffa8012",
+   "path": "NovaKart_Analytics_Project/Data_Processed/Customers_LTV_Segmented.yxdb",
+   "sha256": "75f56d31d753b576bed9987c74b2cb46518c6f86d0eb890a01b8ed65d23089c4",
+   "size": 41243,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 793,
+   "field_types": [
+    "DateTime",
+    "Double",
+    "V_WString"
+   ],
+   "digest": "6ae697f701c72609a6505c29fedfc8b0cbb18590af476fc4c1e1be9c5efc743d"
+  },
+  {
+   "repo": "MOHAMMADALI230/NovaKart-Profitability-Analytics",
+   "commit": "66f007db3ffaad0c36710342b7712178bffa8012",
+   "path": "NovaKart_Analytics_Project/Data_Processed/NovaKart_Metric.yxdb",
+   "sha256": "78e6f9954878d6f2b4e77024b648fa49f03e2b0f8d079adb5beff8cacdd0aa59",
+   "size": 593729,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5009,
+   "field_types": [
+    "DateTime",
+    "Double",
+    "Int16",
+    "V_WString"
+   ],
+   "digest": "33b4acff1700d8caa011effe71b32a6e1934a32380e771233290cbb8220164b1"
+  },
+  {
+   "repo": "MOHAMMADALI230/NovaKart-Profitability-Analytics",
+   "commit": "66f007db3ffaad0c36710342b7712178bffa8012",
+   "path": "NovaKart_Analytics_Project/Data_Processed/Orders_Joined_All.yxdb",
+   "sha256": "b61104a9895b76bc02ef21d1c8f6846077082f13323a9a19a46a6cff4819d7d9",
+   "size": 1246096,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 73517,
+   "field_types": [
+    "DateTime",
+    "Double",
+    "V_WString"
+   ],
+   "digest": "a85ca9e00edc5236dbd2566dfb5bc38d347619f1cf4b39b33cb1223a29290eea"
+  },
+  {
+   "repo": "Muruganandanj/BANK-CUSTOMER-CHURN-ALTERYX",
+   "commit": "1fe3a3210173c18fababd1f95c371496be033014",
+   "path": "PREDCITIONS.yxdb",
+   "sha256": "e68fc1f7a8771eab5a6c1637e827c7f1406c91180a24e5658b1fdd8dd7b1942e",
+   "size": 108788,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 2000,
+   "field_types": [
+    "Float",
+    "Int32",
+    "V_String"
+   ],
+   "digest": "5d63afc0ac15510a6fde42b4bbe68efa2ffabd00c759c9cde368ec0f6864b6f9"
+  },
+  {
+   "repo": "PacktPublishing/Alteryx-Designer-Cookbook",
+   "commit": "525dfb2139db47f72a1c1bc6089619effbd08867",
+   "path": "ch3/Recipe2/DATA/CityBike_extract.yxdb",
+   "sha256": "8a578cf741075e25df184bcd3eb5bfae3effa1f5e8835e95a01ae240212b41d2",
+   "size": 3744623,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 56164,
+   "field_types": [
+    "Date",
+    "DateTime",
+    "Double",
+    "Int16",
+    "V_WString"
+   ],
+   "digest": "60aabe0c611b041284cf850634d1503fa14213252825f427a682ac06a89b643f"
+  },
+  {
+   "repo": "PacktPublishing/Data-Engineering-with-Alteryx",
+   "commit": "36b77828d84f7c094a77c9efef87766a219aef5b",
+   "path": "Chapter 06/Data/places_child.yxdb",
+   "sha256": "4b69d667a6d262b6bd992a90bf8500c9c56c3a047f71f9dec3d5efb0c4e4e474",
+   "size": 1204,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "8b3d73f3d96a69f97c34b8eeed0677046938757bae55c8f867a90721edd588ce"
+  },
+  {
+   "repo": "pals-02/pals-altryx-datathon",
+   "commit": "908f4800e3786b59fa96cf30417f80688d1b412e",
+   "path": "02DataPreparation/05NYCIndoorPoolsDataprep.yxdb",
+   "sha256": "763b19e40aaeafedac382e6492d6b2dd5e17a5d20f4d699240d2c248e3e28bc2",
+   "size": 5645,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 14,
+   "field_types": [
+    "Double",
+    "String",
+    "V_String"
+   ],
+   "digest": "2e78cfe73e522ad512677dfd9c553285344c6eca08ef2032ac119d5656621e60"
+  },
+  {
+   "repo": "pals-02/pals-altryx-datathon",
+   "commit": "908f4800e3786b59fa96cf30417f80688d1b412e",
+   "path": "02DataPreparation/06NYCOutdoorPoolsDataprep.yxdb",
+   "sha256": "88e95bc630608fa933ad212ed3d5a2d35b282b54d4686ee34984b8b101544da2",
+   "size": 64423,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 216,
+   "field_types": [
+    "Double",
+    "String",
+    "V_String"
+   ],
+   "digest": "6496f113b5fcc53170e92c490ff80678a4a292bb4d9d12e1cbf2be77173352cb"
+  },
+  {
+   "repo": "pratik1055/alteryx-data-projects",
+   "commit": "d65c6467ed781cd3a2881b62947a39e589d7c43b",
+   "path": "02-customer-orders-designer-desktop/data/order_items.yxdb",
+   "sha256": "80749e132037ab6449b1ea51f5f4e52d1ae3013ab2dc2c0b661b5133e07d8d1e",
+   "size": 29227,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 3914,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "58362ecdb5222b92745c0561f6e66ea8822dc69ea80895ab525d3bc340a87cfe"
+  },
+  {
+   "repo": "pratik1055/alteryx-data-projects",
+   "commit": "d65c6467ed781cd3a2881b62947a39e589d7c43b",
+   "path": "02-customer-orders-designer-desktop/data/orders.yxdb",
+   "sha256": "ef80391e108626d4b2329d7e01ef594308a37a9990f1ab59b30e68d6ab2ae100",
+   "size": 23149,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1950,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "31047e90aaab139c64fbab41961974eb3fbc6beb0d6bdfce3be110793de1cde7"
+  },
+  {
+   "repo": "rahulnarang45/Alteryx-Realworld-ProblemCaseStatements",
+   "commit": "baf236a906b96acb369d897f75e06f16001854a6",
+   "path": "q1_output1.yxdb",
+   "sha256": "33dfc8d045ba81df9d1a012112ad52856ac494f80c1784bf7ec386cfcca39bda",
+   "size": 981,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 11,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "0736322449381d05f776ee8dce83b8933de0704f999fd59441b36259c6ccc6d9"
+  },
+  {
+   "repo": "rahulnarang45/Alteryx-Realworld-ProblemCaseStatements",
+   "commit": "baf236a906b96acb369d897f75e06f16001854a6",
+   "path": "q2_output2.yxdb",
+   "sha256": "22f73d800087650a7ae254b60d2a621677b732dd878f94e18efcdd9bb1a3c4a8",
+   "size": 17148,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 625,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "c79173a48e52a0429036b94045cc2bd21d58d7664c152e3bfa51466e242446eb"
+  },
+  {
+   "repo": "rahulnarang45/Alteryx-Realworld-ProblemCaseStatements",
+   "commit": "baf236a906b96acb369d897f75e06f16001854a6",
+   "path": "q3_output1.yxdb",
+   "sha256": "32bcbcd8019e9457a1d74e5b77bc68aeede2a3a55a8ef2201e61cc61031d78a6",
+   "size": 361,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 2,
+   "field_types": [
+    "Int64",
+    "V_String"
+   ],
+   "digest": "b24b45bd09bb623b6da247147dd443c44f532d8b977dd6f7696dd0997c65faca"
+  },
+  {
+   "repo": "rahulnarang45/Alteryx-Realworld-ProblemCaseStatements",
+   "commit": "baf236a906b96acb369d897f75e06f16001854a6",
+   "path": "q3_output2.yxdb",
+   "sha256": "a6694490cfba00033c4dc65a2242fd45eebb281d0c2fecb52b26f3fd609b1f18",
+   "size": 413,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 6,
+   "field_types": [
+    "Int64",
+    "V_String"
+   ],
+   "digest": "733778d4ceebcb4c8474e578d87bcbb0e8844b010cdacb4f9fe2b32a80330823"
+  },
+  {
+   "repo": "rahulnarang45/Alteryx-Realworld-ProblemCaseStatements",
+   "commit": "baf236a906b96acb369d897f75e06f16001854a6",
+   "path": "q4_output1.yxdb",
+   "sha256": "b39d8516fb12922e509a2b7ecef27b3cc59ea2d672aee703d73e768f5cf340ec",
+   "size": 580,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 12,
+   "field_types": [
+    "Int64",
+    "V_String"
+   ],
+   "digest": "43dc5b880765fa11371755a208975283ad4aa4021ac0588cec4d4f2daf57f5ec"
+  },
+  {
+   "repo": "ramana4849/ALTERYX_INTERNSHIP",
+   "commit": "6583e0fe70b8bdd6e75469a93ccee1b348aa884b",
+   "path": "examples/Tree_Survey_2018.yxdb",
+   "sha256": "7b32cbda58e24d75de7db6a8b355731efe081c171f661307e6e964e22cb8b8c4",
+   "size": 11000981,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 200000,
+   "field_types": [
+    "Bool",
+    "Date",
+    "Double",
+    "Int16",
+    "SpatialObj",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "6a9798e105cb247b50de66c767a1346f1ad596e423b3403c660bb373a9f185aa"
+  },
+  {
+   "repo": "rdabhane47/alteryx-amazon-cleanup",
+   "commit": "46a3368a66b481f640ab28831e22d76ccf876313",
+   "path": "amazon_cleaned.yxdb",
+   "sha256": "9291a2eb0e072dbfb8b49757b5f06374d6ef8af1470921b1ad05c254ddb16262",
+   "size": 1525215,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 1351,
+   "field_types": [
+    "Int32",
+    "String",
+    "V_String"
+   ],
+   "digest": "a4d67a41e948419f00471a7997a51c6cd6c64f917724f3b9805bda74bdb1d516"
+  },
+  {
+   "repo": "Redback-Operations/redback-data-warehouse",
+   "commit": "50c9a2a09aba4331d7153d1de4aa70e5d0030225",
+   "path": "Archive/Alteryx/Questionnare Data.yxdb",
+   "sha256": "2283ccc00cf9a39023c5fc6649c87b7a8f8a94626af99b4e9a0b5e8924d00f36",
+   "size": 3825760,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 10175,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "f869627966c2b4692aca31df8de6c0e692c2385a787c6dcb333aa0c115371f4c"
+  },
+  {
+   "repo": "relee713/alteryx",
+   "commit": "d845cb72d1f917f07987e07638e819a8f01655a2",
+   "path": "Task1Output.yxdb",
+   "sha256": "43925fb1ddcb7dc574e5a1dd3c0b7c51af66a72460bfce20f8951fc63e2c56bb",
+   "size": 1376750,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 13101,
+   "field_types": [
+    "Date",
+    "DateTime",
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "31534ad99914483482b6c15f12f619b2b70484178d0baea51eee64b89d520543"
+  },
+  {
+   "repo": "relee713/alteryx",
+   "commit": "d845cb72d1f917f07987e07638e819a8f01655a2",
+   "path": "Task2Output.yxdb",
+   "sha256": "5eeddc560976e28ca8a1302887a6e5d667f0bde996dc58bc779040c4bc5dddb3",
+   "size": 1158622,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 8365,
+   "field_types": [
+    "Date",
+    "DateTime",
+    "Double",
+    "Int32",
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "ea1b98284727e1ebcc75d405d0d41382dd14739fba8e815dbb305f104d0939c0"
+  },
+  {
+   "repo": "relee713/alteryx",
+   "commit": "d845cb72d1f917f07987e07638e819a8f01655a2",
+   "path": "Task3Output.yxdb",
+   "sha256": "346e8bfb74546647d72014dc300eba4e7cd6acb7f135dc14766978b83d39b6de",
+   "size": 1262047,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 8365,
+   "field_types": [
+    "Bool",
+    "Date",
+    "DateTime",
+    "Double",
+    "Int32",
+    "Int64",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "8b0d2ac024079cc880e6450108ca80cffa29f7dcb13bd009d3dca0a90583d9b1"
+  },
+  {
+   "repo": "SabrinaHeng/UTM_CourseWork",
+   "commit": "ec67b93f5d860293a94a238275d381d78bd504b4",
+   "path": "Year 3/Sem 2/BI/Exercise Forecast/Superstore.yxdb",
+   "sha256": "937f98169092b0c23c6bf35220bbd5f3ae4c3ecadd50df324b817eb6323c0331",
+   "size": 1282226,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 18319,
+   "field_types": [
+    "Date",
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "50725d15baf34d208ad41b6233b710f7e30bc2614f4c289983ff8a68240c1111"
+  },
+  {
+   "repo": "sarincr/Data-Analytics-with-Alteryx",
+   "commit": "2d4417afebe8ed98aedf84cd7a150bfc021ac1be",
+   "path": "03.Multi/MultiOut.yxdb",
+   "sha256": "e9f99982ca88c67af53b53ddcee2eaaff5994f47470af3e5d4a772c47026f0dd",
+   "size": 7564258,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 108646,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "edaf73006d0465aa5e1e53459c79df3c0eba4953d9256a2e9e5eb53c81c719e4"
+  },
+  {
+   "repo": "sarincr/Data-Analytics-with-Alteryx",
+   "commit": "2d4417afebe8ed98aedf84cd7a150bfc021ac1be",
+   "path": "04.FilterNotNULL/Out1.yxdb",
+   "sha256": "56c8235c4dc118abcf89ac144814dbc6dc9ec0d7e8a2ebf29f1f68b6bc67a927",
+   "size": 1536884,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 44175,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "597f9fb36969426551eae6fc60285c9f4b4fa75bdef87e5f5333fac673e7fc5f"
+  },
+  {
+   "repo": "sarincr/Data-Analytics-with-Alteryx",
+   "commit": "2d4417afebe8ed98aedf84cd7a150bfc021ac1be",
+   "path": "04.FilterNotNULL/Out2.yxdb",
+   "sha256": "04e773a4212388cbff882102d0b77e16c1c38c47f895ea4ce2ca24226c00a7c5",
+   "size": 3794773,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 64471,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "51ba7d51bf5a39c4840a595d7e21049c5238f04936aa6f7659ba979695036f73"
+  },
+  {
+   "repo": "SaudAzmi/airport-alteryx-workflow",
+   "commit": "828b4394e12de72dca60fcfad907f07593aaa4cb",
+   "path": "Output/Airport_city_population.yxdb",
+   "sha256": "cfb9789abbee56d3dea244f58c8dce6fcb9992175017f34e6eb1a8e7a9e85ba3",
+   "size": 159410,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 5296,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "90fab32d79284545004d689f9cc04cbd94f1fc5008c95f1530adbae8f41bff9b"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2015/Day06/Alteryx/tmpGrid.yxdb",
+   "sha256": "1099621aa7f5ba0fe48a1377d3146dc5ecd21f07476e0c71a21e404c8a7d9fcf",
+   "size": 4100774,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 1000000,
+   "field_types": [
+    "Int32",
+    "Int64"
+   ],
+   "digest": "a3c6834f8f9a161103c19778495d979202edeebcfff24fe26f0ad9c8ea17faad"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2024/Day05/Alteryx/inf_fixer_data.yxdb",
+   "sha256": "17d6a9205fb846a4e29e911d083c21b8421ffcc35743d39a31ef1e3abbc0be4f",
+   "size": 1441,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 3,
+   "field_types": [
+    "Int32",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "b0f87262db2c30a36503cba30e516791e554b830c0d537b3855420e2efb20434"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2024/Day05/Alteryx/itf_checker_rules.yxdb",
+   "sha256": "4577ab0b59b4f1b052052bf334a8ded3d26f692f1966af08c9998b460bb6e50a",
+   "size": 5229,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1176,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "ea76220779fe0f8d21744caed868a5bcf14aee273a1290b9cfccd9d9abc666b0"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2024/Day05/Alteryx/itf_fixer_data.yxdb",
+   "sha256": "a00779e2e06d4213c64e925a4ab8c7e34ba7ae44362bcea5ed8a1de5c3f0a89a",
+   "size": 6426,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 96,
+   "field_types": [
+    "Int32",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "10ef965699b369fc89b8ea2cd2c30e8e0044678ee1895f253295bf8691c42678"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2024/Day05/Alteryx/tmpChecker.yxdb",
+   "sha256": "c5ff454ee3805c2048c9d7f6b68845bf95d2d6971f14b335179c8d6bd38995fc",
+   "size": 564,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 21,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "586063dfb59f8a6135cb3c66e8911683d44eaf6b7ec81bd857b6de2823bb3009"
+  },
+  {
+   "repo": "SeanAdams10/AdventOfCodePython",
+   "commit": "06924f874d0614786efe84ef7fc6fd03e2863b7b",
+   "path": "2024/Day06/Alteryx/itf_walk_path-AdamsAMD.yxdb",
+   "sha256": "84787b23df0cb3d29e5b7713a198c81be15e5f49d2357b8144982d257466f5ed",
+   "size": 883,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Int16",
+    "Int32",
+    "V_WString"
+   ],
+   "digest": "d7842ebbe4d6fd45f04ddf4d3c3348ef958f5f492357d234e55c6ceef6424495"
+  },
+  {
+   "repo": "shouryajain72-code/Shourya-Alteryx",
+   "commit": "8afc0cdd7965e9e2c946d733f51c81c193f54dfe",
+   "path": "practice.yxdb",
+   "sha256": "6a41c1522c60d1d2b778fd7a3c3d220163b46219f966329747ce67cdd4d999f4",
+   "size": 1345712,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "refuses",
+   "records": 87524,
+   "field_types": [
+    "Bool",
+    "Date",
+    "Double",
+    "Int16",
+    "Int32"
+   ],
+   "digest": "33135c6af13a62e002cb33f45635069196fb383b120138b7537bd8b30c439e2f"
+  },
+  {
+   "repo": "SiddinathamHarish/Alteryx",
+   "commit": "2ae74e532e4d7764fed3fb98636dbbbdd16ab855",
+   "path": "Practice_Each_Tool/Dynamic/1yxdb.yxdb",
+   "sha256": "94a4dd22c6a0331e4561626f603fe9bbdb4a8c422d52e053597308603a16ed9f",
+   "size": 3889,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 50,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "f3b27a141f7ae7a748d628f1decba27fa356b910ca8fbb7454a8838c4ab0c26c"
+  },
+  {
+   "repo": "SiddinathamHarish/Alteryx",
+   "commit": "2ae74e532e4d7764fed3fb98636dbbbdd16ab855",
+   "path": "Practice_Each_Tool/Interface/DropDown-Analytic/state.yxdb",
+   "sha256": "87f87e9b1eb00a26e9b7520fff10f47ab75e58ebfa18024a982b51444ca3c849",
+   "size": 5113,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 22,
+   "field_types": [
+    "Date",
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "d5a4818000f687eb1f42093f453a1e68ab54391db03950e77494f43d3c764311"
+  },
+  {
+   "repo": "Sivivatu/Alteryx-Weekly-Challenge",
+   "commit": "3ba2812b59c4a61204598e66b28818bdc60a1408",
+   "path": "Challenge 275/List of Primes.yxdb",
+   "sha256": "f141d573e2b1067ea069b0c6cbc43c54a2cfacccebb265197c855841fc40a839",
+   "size": 8062,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1230,
+   "field_types": [
+    "Int32",
+    "V_String"
+   ],
+   "digest": "68b52e0c34940577442ad3cb5c8408f664df25b78fd1619bd1d4aecd62515126"
+  },
+  {
+   "repo": "Suryaprasadindra/Alteryx-flight-delay-project",
+   "commit": "f3039ff767348a1a23e8b068843d44b218f7451b",
+   "path": "clean_flights_2018_2024.yxdb",
+   "sha256": "ccc37a4e8d89318edec97e796d8aef50584a7f7d4f220cc61a6e372c51ad9c1f",
+   "size": 12168038,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 558715,
+   "field_types": [
+    "Int16",
+    "String",
+    "V_String"
+   ],
+   "digest": "dde4f23b4defb063f76373bda301852afad39be0b521c30a0742c90b7ef1618c"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge175.yxzp!/RATIO.yxdb",
+   "sha256": "d80b328270b34289f361cb199d6f0c545b2f503d7db653e4b460dd75c79017d6",
+   "size": 396,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Double",
+    "V_WString"
+   ],
+   "digest": "9009c4a083635998b3b96f7a9b0bc0970ccbf719cb409e3c0fe7dc67dfd65c5f"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge175.yxzp!/Tire Size Data 2.yxdb",
+   "sha256": "f2b25ba716e3dd824000b3e2291a95f3b31ba2e769abe7eb3117c692a49d03e2",
+   "size": 1289,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Double",
+    "Float",
+    "V_String"
+   ],
+   "digest": "594654ef24ccf4f34b74f7aeb2bf904a1dfabb944d89ca1ee51f88e0110e4e54"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge175.yxzp!/Wheel size.yxdb",
+   "sha256": "32764f3265955730514a8d87f177cec2d0ae34e3738c6d8e3b8bc655cc830b18",
+   "size": 462,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "Float",
+    "V_WString"
+   ],
+   "digest": "b1f45636512b5eb8339c9745856cd04b3342f023207865b41346f2717bd3039f"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge175.yxzp!/Width_MM.yxdb",
+   "sha256": "a6574825a2a4edc46311a0ec358bbc0cc63c02ca940e5618041a65b137bebe5e",
+   "size": 1073,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 58,
+   "field_types": [
+    "Double",
+    "V_WString"
+   ],
+   "digest": "82ae44798e5c46bf8a26724dfbcd822a25f45dfdddf1c50df4de7681bd887bfb"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge215.yxzp!/Region.yxdb",
+   "sha256": "8f63e157853f84db7255e56cb6da45b5062bf2065241e8ec68291bf439395be5",
+   "size": 436,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 8,
+   "field_types": [
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "958e965adab0d37b04e08aaff9016f3f154ab8904ad39494e572a8a08ef50afd"
+  },
+  {
+   "repo": "Szymon-Czuszek/Alteryx-Weekly-Challenges",
+   "commit": "e017dd81707c78f8dab41d26fac74b37d3367a46",
+   "path": "Workflow-Files/WeeklyChallenge215.yxzp!/Type.yxdb",
+   "sha256": "7b75e18714785b5570c1153f0929ae180849bf291ff3c03462da7c7f2fb32776",
+   "size": 570,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 18,
+   "field_types": [
+    "V_WString"
+   ],
+   "digest": "a5ccd723461fa100866119e1754fddae93cb49986669722940b525e46d009da3"
+  },
+  {
+   "repo": "tadamaen/Analysing-Sales-Data-In-Alteryx",
+   "commit": "f12207a3cb06d11af3a4279bd2eff7b5d1ab9098",
+   "path": "Question 1.yxzp!/_externals/1/Customer Data Cleaned.yxdb",
+   "sha256": "2f79a4581cc57c5dbbf7f6ddc36b67e4c09cf4c02d05496532a15924df2457b5",
+   "size": 8743,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 500,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "7b7e56eedc33810edb5e04114c9560225ce4f242900b9403626fcad2ffbdb0e2"
+  },
+  {
+   "repo": "tadamaen/Analysing-Sales-Data-In-Alteryx",
+   "commit": "f12207a3cb06d11af3a4279bd2eff7b5d1ab9098",
+   "path": "Question 1.yxzp!/_externals/1/Order Details Cleaned.yxdb",
+   "sha256": "92ad03917b413a6096025d7048b70abcb19967f4b7932006e6bc748064c1b581",
+   "size": 16972,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1500,
+   "field_types": [
+    "Double",
+    "V_String"
+   ],
+   "digest": "a8945ad4e0d4b539ee02d7a382a932a3133959ef1d9d9da33f4ab292a25f871f"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/332/challenge_332_solution.yxzp!/_externals/1/Products.yxdb",
+   "sha256": "ff26a014699ea72e1fa9e0d29a3f0e7b26fa42bf048f924aac8a4f5c55e71a16",
+   "size": 44171,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 299,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "838bfb0fb775657cd9b2c8f5cc704265a3728592cfb4bb96521ef28328c9eae5"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/333/challenge_333_solution.yxzp!/Output2.yxdb",
+   "sha256": "55aaf8343a1f168f4ee044b75cf8019828a0706b339e417d6264c9a55165de5b",
+   "size": 5474,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "56f30cc100d58222123bec901ae2b2b0c112a83ae623fc8d58c141bed1498ec7"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/333/challenge_333_solution.yxzp!/ds_salaries.yxdb",
+   "sha256": "31b2f93f3756b03526300eba325fa3c5418a9a3053809aed17759bfaa17b247d",
+   "size": 13986,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 607,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "7d255665d759ad0d4dcdc5713060a306de6954ab55145757909e0c14b9d09175"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/343/challenge_343_solution_updated.yxzp!/Input.yxdb",
+   "sha256": "21d403b9f4015fcf13c19fcb98a7c81cf3257c0d3e32f119bd846f32047942d2",
+   "size": 40946,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1000,
+   "field_types": [
+    "Double",
+    "V_WString"
+   ],
+   "digest": "f064091a41c33859795f63c154c2aefbfd616afdbf8831fa84caba705ce2fb1d"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/378/Weekly%20Challenge%20378_Start%20File_UPDATED.yxzp!/ACE Starting Data.yxdb",
+   "sha256": "a2cbe94c18d882ed16e289ae9a7971ae699271c1750ba34ec5be9c063dbacc71",
+   "size": 552847,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 20093,
+   "field_types": [
+    "Double",
+    "V_String",
+    "V_WString"
+   ],
+   "digest": "3fc96eb48b38187f7d1e1c0ab7e2a2d99e479e53c2cdcf6cb61d72d7f8a3f687"
+  },
+  {
+   "repo": "tmich1997/alt2py-testing",
+   "commit": "d416453d4fbda4285103a61c3b6e286ffb41bfb8",
+   "path": "src/challenges/379/challenge_379_start_file.yxzp!/TripData.yxdb",
+   "sha256": "c53a756a87f0f903d868926fb5179fe1ce3cec49f9a0deb84dd051b19726d4ad",
+   "size": 130943,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1188,
+   "field_types": [
+    "Date",
+    "Int32",
+    "SpatialObj"
+   ],
+   "digest": "1620f070595d113f9a17543cc3a14faa39bc55e9ac2db456628c17b4dc7f34dd"
+  },
+  {
+   "repo": "viniciussalum0405/desafios_alteryx",
+   "commit": "bf2706fec469f1954b3c7bef70d515782e75ad5e",
+   "path": "Desafio_175_Alteryx/dropdown1.yxdb",
+   "sha256": "88e8d19624a08c4e3711d9eddee3a66cde0f1add6011274345e7dd6d438f3cd5",
+   "size": 1047,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 58,
+   "field_types": [
+    "Double"
+   ],
+   "digest": "b23e00e39b4b0e35538fac62bc771f7182f11f2eb7fde1f061131b501e62a46f"
+  },
+  {
+   "repo": "viniciussalum0405/desafios_alteryx",
+   "commit": "bf2706fec469f1954b3c7bef70d515782e75ad5e",
+   "path": "Desafio_175_Alteryx/dropdown2.yxdb",
+   "sha256": "d345339823ba271bbd61abb604c9227c8bc39c814b2eae582c2fd2d0f9b4d026",
+   "size": 604,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 7,
+   "field_types": [
+    "Double"
+   ],
+   "digest": "85c7f11dc97a171c14eee7b79d8a30afb1cd8fa804c6540d69e4e40f7f1f3cfc"
+  },
+  {
+   "repo": "viniciussalum0405/desafios_alteryx",
+   "commit": "bf2706fec469f1954b3c7bef70d515782e75ad5e",
+   "path": "Desafio_175_Alteryx/dropdown3.yxdb",
+   "sha256": "718ac75fdcbf6db3dec28e4e2593a55c37ad6e22f15d5dbafc0b88b6fb56e2d2",
+   "size": 806,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 3,
+   "field_types": [
+    "Double",
+    "Float"
+   ],
+   "digest": "5aa227726ab65cb9f4bec9bc713c35569c1c9adbd47372b47fff78b745b96dd2"
+  },
+  {
+   "repo": "viniciussalum0405/desafios_alteryx",
+   "commit": "bf2706fec469f1954b3c7bef70d515782e75ad5e",
+   "path": "Desafio_395_Alteryx/Desafio_395_Alteryx.yxzp!/Output_Challenge_395.yxdb",
+   "sha256": "9042ef46359d12920802727bf4376c14fc11c46b2996228a00ca7634ed44e436",
+   "size": 6377,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 1,
+   "field_types": [
+    "V_String"
+   ],
+   "digest": "1c3a2322b1104df48e9138ed22cda68ed4ebc21679f7e5d38c6dba61f7a95b94"
+  },
+  {
+   "repo": "ziadasal/alteryx-mini-projects",
+   "commit": "9b7bd8468e6031d33d33e60f8b43b6421f4cdc78",
+   "path": "Challenge 393 Find the Best Yarn/Challenge_393_start_file/Output_Task1.yxdb",
+   "sha256": "27504e50aff8fc3a70c04689de4e5c97493a1f2dc60a601c7faf1749c7f16740",
+   "size": 1023883,
+   "source": "YXDB-Sources index (2026-09-20)",
+   "sigilyx_0_4_2": "same values",
+   "records": 93774,
+   "field_types": [
+    "Int32",
+    "V_String"
+   ],
+   "digest": "326c3dc8dad144cd9a2ecaf20ae72665067899bbf6d8e66d70fdbc266efc5647"
+  }
+ ]
+}

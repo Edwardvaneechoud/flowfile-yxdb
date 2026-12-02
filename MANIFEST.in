@@ -1,0 +1,3 @@
+include flowfile_yxdb/_speedups.pyx
+exclude flowfile_yxdb/_speedups.c
+prune tests
