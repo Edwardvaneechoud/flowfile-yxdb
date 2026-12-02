@@ -3,6 +3,7 @@
 Run ``python scripts/fetch_corpus.py`` first; files that are not present are skipped.
 """
 
+import json
 import re
 import struct
 import zlib
@@ -130,6 +131,29 @@ def test_floats_match_the_text_copy_of_the_same_codes():
     text = fy.read_yxdb(corpus_file("relee713/alteryx", "Task1Output.yxdb"))
     for col in ["Primary ICD Diagnosis Code", "Admit ICD Diangosis Code", "Primary ICD Procedure Code"]:
         assert floats[col].equals(text[col].cast(pl.Float32, strict=False)), col  # "V24.0" or empty: null in both
+
+
+def test_float_zeros_are_zeros_not_nulls():
+    """Every one of these 702 rows has Balance 0 in Customer-Churn-Records.csv, in the same repository and commit;
+    the other 1,298 equal float32 of the CSV's value (compared by RowNumber on 2026-12-02)."""
+    balance = fy.read_yxdb(corpus_file("Muruganandanj/BANK-CUSTOMER-CHURN-ALTERYX", "PREDCITIONS.yxdb"))["Balance"]
+    assert balance.null_count() == 0
+    assert (balance == 0).sum() == 702
+    assert balance.filter(balance != 0).min() == pytest.approx(3768.69, rel=1e-6)
+
+
+def test_long_strings_stored_in_blob_blocks_are_whole():
+    puzzle = fy.read_yxdb(corpus_file("AkimasaKajitani/AdventOfCode", "2015/Day12/2015_12_input.yxdb"))["Input"][0]
+    assert len(puzzle) == 37_048
+    assert isinstance(json.loads(puzzle), list)
+    filing = fy.read_yxdb(
+        corpus_file(
+            "ashercurtis/ACCTG521_Labs",
+            "Class20_FinalProjectHelpers/1 Extract MDA/extractMDA_item7.yxzp!/_externals/1/Tesla_10K-Alteryx.yxdb",
+        )
+    )["DownloadData"][0]
+    assert len(filing) == 15_527_801
+    assert filing.startswith("<SEC-DOCUMENT>") and filing.rstrip().endswith("</SEC-DOCUMENT>")
 
 
 def test_spatial_points_match_the_latitude_and_longitude_columns():

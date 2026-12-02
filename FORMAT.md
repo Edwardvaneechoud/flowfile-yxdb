@@ -71,22 +71,24 @@ blob block) and is not part of the size. The reader checks that the records use 
 Fields follow each other in schema order with no separators, so one misread field shifts every field after it.
 That is why the reader insists that a record decodes to exactly its size, and raises otherwise.
 
-A record may stop before its last fields; those fields are null (**confirmed**: sigilyx agrees on all 1,236 such
-records in `relee713/alteryx Task1Output.yxdb`).
+A record may stop before its last fields; those fields are null (**guessed**: the reader accepts it, but under the
+rules below no record in the corpus stops early).
 
-Every value starts with a prefix byte. Two kinds of null exist for most types: a prefix below the type's base, and
-a type-specific byte `0x40 + type code` (table at the end).
+Every value starts with a prefix byte, and a null is one type-specific byte (table at the end). The reader accepts
+only the prefixes listed here for each type and raises on any other. Across the corpus's 4.99 million records no
+value uses another prefix; in particular no null is written as `0x00` or as some other byte below the type's value
+prefixes, which earlier versions of this reader accepted and which let a misread field pass as a null.
 
 ### Integers (Byte, Int16, Int32, Int64): the rule this reader changes
 
 | Prefix | Value |
 |---|---|
-| below `0x06` | null |
 | `0x06` | 0 |
 | `0x07` | 1 byte, **unsigned** (0–255) |
 | `0x08` | 2 bytes, signed |
 | `0x09` | 4 bytes, signed |
 | `0x0A` | 8 bytes, signed |
+| `0x49` (Int32), `0x4A` (Int64), `0x47` (Byte), `0x45` (Int16) | null; seen for Int32 and Int64 only |
 
 The writer picks the narrowest width per value: 1 byte for 0–255, otherwise the smallest signed width that holds it.
 **Confirmed** for zero, 1-byte, positive 2- and 4-byte and negative 2-byte values: about 7.2 million integers in 76
@@ -116,15 +118,19 @@ integer rule every corpus file decodes without it, so the byte it explained was 
 
 ### Other fixed types
 
-| Type | Encoding | Nulls | Status |
+| Type | Encoding | Null | Status |
 |---|---|---|---|
-| Bool | `0x14` false, `0x15` true | `0x43`; `0x00` assumed | confirmed: relee713 Task3 `Readmit` equals `Sequence ID > 1` on all 8,365 rows |
-| Double | `0x06` is 0.0; otherwise `prefix − 4` bytes of an IEEE 754 double, little-endian, trailing zero bytes stripped (in practice always `0x0C` + 8 bytes) | below `0x06`, `0x48`, `0x4C` | confirmed (`0x4C` is the null in CityBike) |
-| Float | `0x07` is 0.0; otherwise `prefix − 7` bytes of an IEEE 754 single, trailing zeros stripped | below `0x07`, `0x4B` | confirmed: habramsohn's Float ICD codes equal float32 of relee713's text codes for the same 13,101 rows |
-| Date | `prefix − 0x0A` bytes, unsigned: days since 1899-12-30 | below `0x0A`, `0x4D` | confirmed: pcard dates equal the text they were parsed from (1,012,364 rows); CityBike birthdays equal their year, month and day columns |
-| DateTime | `prefix − 0x08` bytes, unsigned, 48 bits: days since 1899-12-30 in the top 24, centiseconds since midnight in the bottom 24 | below `0x08`, `0x4E` | confirmed: equals the email header text in parsedData (26,751 rows); CityBike stop − start equals the trip duration |
-| Time | guessed as `prefix − 0x0C` bytes of centiseconds since midnight | below `0x0C`, `0x4F` | **guessed** |
-| FixedDecimal | `0x04`, a digit-count byte P, a sign/scale byte (bit 7 sign, low 7 bits scale), then `P // 2 + 1` bytes of packed BCD of which the first `P + 1` digits count | `0x00`, `0x4C` | confirmed: Profit = (Sale Price − Cost per Item) × Quantity on all 1,500 rows of kumarritik24's orders |
+| Bool | `0x14` false, `0x15` true | `0x43` (guessed: no Bool is null in the corpus) | confirmed: relee713 Task3 `Readmit` equals `Sequence ID > 1` on all 8,365 rows |
+| Double | `0x06` is 0.0; otherwise `0x0C` and the 8 bytes of an IEEE 754 double, little-endian | `0x4C`; `0x48` guessed | confirmed (`0x4C` is the null in CityBike); 4.4 million values use only these three prefixes |
+| Float | `0x06` is 0.0; otherwise `0x0B` and the 4 bytes of an IEEE 754 single | `0x4B` | confirmed: habramsohn's Float ICD codes equal float32 of relee713's text codes for the same 13,101 rows; the 702 `0x06` values of `Balance` in `Muruganandanj/BANK-CUSTOMER-CHURN-ALTERYX PREDCITIONS.yxdb` are 0 in the `Customer-Churn-Records.csv` beside it, and its other 1,298 values equal float32 of the CSV |
+| Date | `0x0D` and 3 bytes, unsigned: days since 1899-12-30 | `0x4D` | confirmed: pcard dates equal the text they were parsed from (1,012,364 rows); CityBike birthdays equal their year, month and day columns |
+| DateTime | `0x0E` and 6 bytes, unsigned, 48 bits: days since 1899-12-30 in the top 24, centiseconds since midnight in the bottom 24 | `0x4E` (guessed: no DateTime is null in the corpus) | confirmed: equals the email header text in parsedData (26,751 rows); CityBike stop − start equals the trip duration |
+| Time | guessed as `0x0F` and 3 bytes of centiseconds since midnight | `0x4F` | **guessed** |
+| FixedDecimal | `0x04`, a digit-count byte P, a sign/scale byte (bit 7 sign, low 7 bits scale), then `P // 2 + 1` bytes of packed BCD of which the first `P + 1` digits count | `0x4C` (guessed: no FixedDecimal is null in the corpus) | confirmed: Profit = (Sale Price − Cost per Item) × Quantity on all 1,500 rows of kumarritik24's orders |
+
+Earlier versions read Double, Float, Date and DateTime as `prefix − base` bytes with trailing zero bytes stripped,
+and took Float's zero to be `0x07`. Every such value in the corpus has the one width above, so other widths are
+refused, and `0x06` is zero for Float as it is for Double and the integers.
 
 ### Strings and binary values
 
@@ -132,23 +138,38 @@ integer rule every corpus file decodes without it, so the byte it explained was 
 |---|---|---|---|
 | `0x80 \| n` | n bytes inline | n bytes inline | n bytes inline |
 | long inline | `0x01` + u16 length | `0x02` + u16 length | `0x03` + u16 length |
-| in a blob block | `0x11` + u32 file offset + u32 length | `0x12` + u64 file offset | `0x13` + u64 file offset |
-| null | `0x00`, `0x41` | `0x00`, `0x41` | `0x00`, `0x41`, `0x43` |
+| in a blob block | `0x11` + u64 file offset | `0x12` + u64 file offset | `0x13` + u64 file offset |
+| null | `0x41` | `0x41`, `0x43` (guessed) | `0x43`; `0x41` guessed |
+
+A value in a blob block is the whole decompressed block.
 
 Text is UTF-8 for every string type, wide or narrow; bytes that are not UTF-8 raise. SpatialObj values are Alteryx's
 ESRI-shape bytes, returned as they are. **Confirmed**: Blob values stored in blob blocks are complete PNG images with
 valid chunk checksums (24 images); SpatialObj points equal the Latitude/Longitude columns beside them (200,000 rows
-of Tree_Survey_2018) and Maine's county polygons lie inside Maine. Strings agree with sigilyx in every file both read.
+of Tree_Survey_2018) and Maine's county polygons lie inside Maine. Strings in blob blocks: the 37,048-character
+`Input` of `AkimasaKajitani/AdventOfCode 2015_12_input.yxdb` parses as JSON, and `DownloadData` in
+`ashercurtis/ACCTG521_Labs Tesla_10K-Alteryx.yxdb` is one complete 15.5 MB `<SEC-DOCUMENT>`. Earlier versions read
+the reference as a u32 offset and a u32 length; that second word is 0 in both files, so both came back empty.
 
 ### Type-specific null bytes
 
-`0x40 + type code`: V_String/V_WString `0x41`, Bool `0x43`, Int16 `0x45`, Byte `0x47`, Double `0x48`, Int32 `0x49`,
-Int64 `0x4A`, Float `0x4B`, FixedDecimal `0x4C`, Date `0x4D`, DateTime `0x4E`, Time `0x4F` (guessed).
+Seen in the corpus: V_String/V_WString `0x41`, SpatialObj `0x43`, Int32 `0x49`, Int64 `0x4A`, Float `0x4B`, Double
+`0x4C`, Date `0x4D`.
+
+Accepted but never seen (**guessed**, as `0x40` plus Alteryx's type code): Bool `0x43`, Int16 `0x45`, Byte `0x47`,
+Double `0x48`, FixedDecimal `0x4C`, DateTime `0x4E`, Time `0x4F`, Blob `0x41` and `0x43`, SpatialObj `0x41`.
+
+The bytes that are seen also fit another reading: `0x40` plus the prefix of the type's widest value (Int32 `0x09`,
+Int64 `0x0A`, Float `0x0B`, Double `0x0C`, Date `0x0D`; strings and SpatialObj with their long-inline prefixes
+`0x01` and `0x03`). That reading explains why Double's null is `0x4C` and not `0x48`, and it predicts `0x48` for
+Int16 and `0x42` for Blob, which the reader refuses. No corpus file decides it.
 
 ## Unknown
 
 - Time and WString: no corpus file has them.
 - Negative 4-byte and any 8-byte integers: no corpus file has them.
-- Strings longer than 65,535 bytes stored inline: none seen (longer values go to blob blocks in the corpus).
+- Nulls of Bool, Byte, Int16, FixedDecimal, DateTime, Time and Blob: no corpus file has one (see above).
+- The length at which a string moves from `0x01` + u16 to a blob block: the two blob-block strings in the corpus
+  are 37,048 and 15,527,801 bytes long.
 - The footer's fields beyond the `YXE2` magic, and the 16 bytes in a blob block header.
 - The spatial index blocks' contents.

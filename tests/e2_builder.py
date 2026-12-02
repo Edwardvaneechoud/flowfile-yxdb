@@ -92,9 +92,12 @@ def write_e2(path, fields: list[tuple], blocks: list[list[bytes]]) -> str:
     return str(path)
 
 
-def enc_int(v: int | None) -> bytes:
+INT_NULL = {"Byte": 0x47, "Int16": 0x45, "Int32": 0x49, "Int64": 0x4A}
+
+
+def enc_int(v: int | None, ftype: str = "Int32") -> bytes:
     if v is None:
-        return b"\x00"
+        return bytes([INT_NULL[ftype]])
     if v == 0:
         return b"\x06"
     if 0 < v <= 0xFF:
@@ -107,7 +110,7 @@ def enc_int(v: int | None) -> bytes:
 
 def enc_str(s: str | None) -> bytes:
     if s is None:
-        return b"\x00"
+        return b"\x41"
     raw = s.encode("utf-8")
     if len(raw) <= 0x7F:
         return bytes([0x80 | len(raw)]) + raw
@@ -130,17 +133,14 @@ def enc_float(v: float | None) -> bytes:
     if v is None:
         return b"\x4b"
     if v == 0:
-        return b"\x07"
-    raw = struct.pack("<f", v).rstrip(b"\0")
-    return bytes([0x07 + len(raw)]) + raw
+        return b"\x06"
+    return b"\x0b" + struct.pack("<f", v)
 
 
 def enc_date(d: dt.date | None) -> bytes:
     if d is None:
         return b"\x4d"
-    days = (d - OLE_EPOCH).days
-    raw = days.to_bytes(4, "little").rstrip(b"\0")
-    return bytes([0x0A + len(raw)]) + raw
+    return b"\x0d" + (d - OLE_EPOCH).days.to_bytes(3, "little")
 
 
 def enc_datetime(t: dt.datetime | None) -> bytes:
@@ -163,7 +163,7 @@ def enc_fixed_decimal(v: Decimal | None, scale: int) -> bytes:
 
 def enc_binary_inline(v: bytes | None, long_prefix: int) -> bytes:
     if v is None:
-        return b"\x00"
+        return b"\x43"
     if len(v) <= 0x7F:
         return bytes([0x80 | len(v)]) + v
     return bytes([long_prefix]) + struct.pack("<H", len(v)) + v

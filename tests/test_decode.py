@@ -85,6 +85,60 @@ def test_type_specific_null_bytes(tmp_path, ftype, null_byte):
     ]
 
 
+@pytest.mark.parametrize(
+    ("ftype", "generic_null"),
+    [
+        ("Int32", 0x00),
+        ("Int64", 0x05),
+        ("Double", 0x00),
+        ("Double", 0x05),
+        ("Float", 0x05),
+        ("Date", 0x00),
+        ("Date", 0x09),
+        ("DateTime", 0x07),
+        ("Time", 0x0B),
+        ("Bool", 0x00),
+        ("FixedDecimal", 0x00),
+        ("V_String", 0x00),
+        ("Blob", 0x00),
+        ("SpatialObj", 0x00),
+    ],
+)
+def test_a_byte_below_the_value_prefixes_is_not_a_null(tmp_path, ftype, generic_null):
+    """No public file marks a null this way, so such a byte is a misread field and must not pass as one."""
+    path = write_e2(
+        tmp_path / "t.yxdb", [("v", ftype, None, 2 if ftype == "FixedDecimal" else None)], [[bytes([generic_null])]]
+    )
+    with pytest.raises(fy.DecodeError) as e:
+        fy.read_yxdb(path)
+    assert (e.value.record, e.value.field) == (0, "v")
+
+
+def test_fields_read_over_another_types_bytes_raise_instead_of_returning_nulls(tmp_path):
+    path = write_e2(tmp_path / "t.yxdb", [(c, "Date") for c in "abcd"], [[b"\x06\x07\x08\x09"]])
+    with pytest.raises(fy.DecodeError, match="prefix 0x06 is not a Date"):
+        fy.read_yxdb(path)
+
+
+@pytest.mark.parametrize(
+    ("ftype", "encoded"),
+    [
+        ("Double", b"\x07\x01\x02\x03"),
+        ("Double", b"\x0b\x00\x00\x80\x3f"),
+        ("Float", b"\x07"),
+        ("Float", b"\x0a\x00\x80\x3f"),
+        ("Date", b"\x0c\x7a\xa6"),
+        ("Date", b"\x0e\x7a\xa6\x00\x00"),
+        ("DateTime", b"\x0b\x01\x02\x03"),
+        ("Time", b"\x0e\x01\x02"),
+    ],
+)
+def test_a_width_no_public_file_uses_is_refused(tmp_path, ftype, encoded):
+    path = write_e2(tmp_path / "t.yxdb", [("v", ftype)], [[encoded]])
+    with pytest.raises(fy.DecodeError, match=f"is not a {ftype}"):
+        fy.read_yxdb(path)
+
+
 def test_strings_short_long_and_unicode(tmp_path):
     long = "x" * 300
     col = read_one(tmp_path, "V_WString", [enc_str("Alexis Sánchez"), enc_str(long), enc_str(""), enc_str(None)])
@@ -108,6 +162,12 @@ def test_bool_float_double(tmp_path):
     assert df["f"][0] == pytest.approx(715.97, rel=1e-6)
     assert df["d"].to_list() == [33_756_000.0, 0.0]
     assert df.schema == pl.Schema({"b": pl.Boolean, "f": pl.Float32, "d": pl.Float64})
+
+
+def test_float_zero_is_the_same_byte_as_double_zero(tmp_path):
+    # 702 zero balances in the public bank-churn file are stored this way; they used to come back as nulls.
+    col = read_one(tmp_path, "Float", [b"\x06", enc_float(1.5), b"\x4b"])
+    assert col.to_list() == [0.0, 1.5, None]
 
 
 def test_dates_and_datetimes(tmp_path):
@@ -168,8 +228,7 @@ def test_blob_spatial_and_string_values_stored_in_blob_blocks(tmp_path):
         + b"\x13"
         + off_shape.to_bytes(8, "little")
         + b"\x11"
-        + off_text.to_bytes(4, "little")
-        + len(text).to_bytes(4, "little")
+        + off_text.to_bytes(8, "little")
     )
     inline = enc_binary_inline(b"tiny", 0x02) + enc_binary_inline(bytes(300), 0x03) + enc_str("short")
     b.add_records([rec, inline], blob_flag=True)

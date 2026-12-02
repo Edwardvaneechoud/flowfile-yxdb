@@ -83,13 +83,15 @@ that occurs in the corpus is also checked against truth carried inside the files
 | Double, DateTime | trip duration = stop time − start time (56,164 rows) |
 | DateTime | equals the email header text it was parsed from (26,751 rows) |
 | Date | equals the text it was parsed from (1,012,364 rows); birthday equals year, month and day columns |
-| Float | equals float32 of the text copy of the same codes (13,101 rows) |
+| Float | equals float32 of the text copy of the same codes (13,101 rows); 702 zeros are zeros in the CSV they came from |
+| Long strings | a 37,048-character value stored in a blob block parses as JSON; a 15.5 MB filing is complete |
 | FixedDecimal | Profit = (Sale Price − Cost per Item) × Quantity (1,500 rows) |
 | Bool | `Readmit` = `Sequence ID > 1` (8,365 rows) |
 | Blob | 24 images are complete PNGs with valid checksums |
 | SpatialObj | 200,000 points equal their Latitude/Longitude columns; county polygons lie inside Maine |
 
-Not covered, because no public file has them: Time, WString, negative 4-byte and any 8-byte integers.
+Not covered, because no public file has them: Time, WString, negative 4-byte and any 8-byte integers, and nulls of
+Bool, Byte, Int16, FixedDecimal, DateTime and Blob. A prefix byte that no public file shows for a type is refused.
 
 The main difference from earlier work is the integer encoding: a prefix gives a width of 1 (unsigned), 2, 4 or 8
 (signed) bytes per value. There is no per-file "base" to guess. [FORMAT.md](FORMAT.md) describes both formats, the
