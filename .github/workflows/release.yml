@@ -1,18 +1,12 @@
 name: Release
 
 # Push a tag vX.Y.Z (matching the version in pyproject.toml) to build everything and publish to PyPI.
-# Run it by hand with "testpypi" to publish to TestPyPI first, or "none" to only build. See RELEASING.md.
+# Run it by hand to only build, without publishing. See RELEASING.md.
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
-    inputs:
-      target:
-        description: Where to publish
-        type: choice
-        options: [none, testpypi]
-        default: none
 
 permissions:
   contents: read
@@ -91,22 +85,3 @@ jobs:
           path: dist
           merge-multiple: true
       - uses: pypa/gh-action-pypi-publish@release/v1
-
-  publish-testpypi:
-    name: publish to TestPyPI
-    if: github.event_name == 'workflow_dispatch' && inputs.target == 'testpypi'
-    needs: [wheels, sdist-and-pure]
-    runs-on: ubuntu-latest
-    environment:
-      name: testpypi
-      url: https://test.pypi.org/project/flowfile-yxdb/
-    permissions:
-      id-token: write
-    steps:
-      - uses: actions/download-artifact@v8
-        with:
-          path: dist
-          merge-multiple: true
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          repository-url: https://test.pypi.org/legacy/
