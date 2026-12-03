@@ -6,19 +6,17 @@ stored anywhere.
 ## Once
 
 1. Create the GitHub repository `Edwardvaneechoud/flowfile-yxdb` (public) and push `main`.
-2. In the repository's **Settings → Environments**, create `pypi` and `testpypi`. Adding yourself as a required
-   reviewer on `pypi` makes every release wait for your click.
+2. In the repository's **Settings → Environments**, create `pypi`. Adding yourself as a required
+   reviewer on it makes every release wait for your click.
 3. On [pypi.org](https://pypi.org/manage/account/publishing/), add a **pending trusted publisher**:
    project `flowfile-yxdb`, owner `Edwardvaneechoud`, repository `flowfile-yxdb`, workflow `release.yml`,
-   environment `pypi`. Do the same on [test.pypi.org](https://test.pypi.org/manage/account/publishing/) with
-   environment `testpypi`.
+   environment `pypi`.
 
 ## Every release
 
 1. Set the version in `pyproject.toml` and in `flowfile_yxdb/__init__.py` (`__version__`); the workflow refuses a
    tag that does not match both.
-2. Optional dry run: **Actions → Release → Run workflow**, target `testpypi`. Then check it installs:
-   `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ flowfile-yxdb`
+2. Optional dry run: **Actions → Release → Run workflow** builds and tests everything without publishing.
 3. Tag and push: `git tag v0.1.0 && git push origin v0.1.0`.
 
 ## What gets published
