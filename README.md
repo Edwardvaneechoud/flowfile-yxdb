@@ -65,17 +65,9 @@ blocks follow the last record.
 
 ### E2 (AMP engine)
 
-Tested against 182 public E2 files from 56 GitHub repositories:
+Tested against 182 public E2 files from 56 GitHub repositories: all 182 decode and none is refused.
 
-| | Files |
-|---|---|
-| Decoded, values identical to sigilyx 0.4.2 | 165 |
-| Decoded; sigilyx 0.4.2 reads negative 2-byte integers as large positive numbers | 1 |
-| Decoded; sigilyx 0.4.2 refuses the file | 16 |
-| Refused | 0 |
-
-Agreeing with another reader is not proof, since both work from the same reverse-engineered notes. So every field type
-that occurs in the corpus is also checked against truth carried inside the files themselves (`tests/test_corpus.py`):
+Decoding without an error is not proof that the values are right. So every field type that occurs in the corpus is also checked against truth carried inside the files themselves (`tests/test_corpus.py`):
 
 | Type | Check |
 |---|---|
@@ -119,9 +111,7 @@ that diff.
 
 ## Credits
 
-The corpus started from Sigilweaver's [YXDB-Sources](https://github.com/Sigilweaver/YXDB-Sources) index, and
-SigilYX's [E2 specification](https://github.com/Sigilweaver/SigilYX/blob/main/SPECIFICATION-E2.md) was the starting
-point for the format notes. This code was written independently of SigilYX's.
+The corpus started from Sigilweaver's [YXDB-Sources](https://github.com/Sigilweaver/YXDB-Sources) index.
 
 ## License
 
