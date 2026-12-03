@@ -37,9 +37,7 @@ the offset of the value from the start of the slot. At that offset, an odd first
 # E2 (AMP engine)
 
 What this reader assumes, and the evidence for it. Alteryx has not published this format: everything here comes
-from public files on GitHub (the corpus in `corpus/manifest.json`). SigilYX's
-[SPECIFICATION-E2.md](https://github.com/Sigilweaver/SigilYX/blob/main/SPECIFICATION-E2.md) was the starting point;
-where this document disagrees with it, the section says so and gives the file that decides it.
+from public files on GitHub (the corpus in `corpus/manifest.json`).
 
 Status words: **confirmed** means every corpus file that uses the feature decodes with it and an independent check
 agrees; **observed** means corpus files decode with it but nothing independent checks the values; **guessed** means
@@ -95,26 +93,20 @@ The writer picks the narrowest width per value: 1 byte for 0–255, otherwise th
 corpus files. **Not seen**: negative 4-byte values and any 8-byte value; they follow from the same rule but no public
 file tests them.
 
-SigilYX's spec says instead that the byte count is `prefix − 6` ("base 6") in some files and `prefix − 5` ("base 5")
-in others, with no flag to tell them apart, and that readers must guess. The evidence against it:
+The prefix is a width and not an offset such as `prefix − 6` or `prefix − 5`. The evidence:
 
 - `FL-Marine/Alteryx-Work-Flows EPL_2018_alteryx.yxdb`, record 6: `Annual_Salary_GBP` is `09 c0 cd 17 00` (4 bytes,
   1,560,000) and `Weekly_Salary_GBP` in the same record is `08 30 75` (2 bytes, 30,000). No single base fits both.
   Every player's annual salary is exactly 52 × the weekly one.
 - `etiennebert/forest_club ..._State_GTAP_AEZ_limited.yxdb`: `09 1c dc 00 00` is 56,348 in 4 bytes, although it fits
   in 2 unsigned bytes. It does not fit in 2 *signed* bytes (max 32,767), which is why the writer went to 4.
-- Under this rule, all 16 corpus files that sigilyx 0.4.2 refuses decode exactly: 10 refused for "ambiguous Int32
-  framing", 4 for leftover bytes, 2 for a schema or prefix mismatch.
+- Under this rule every corpus file decodes.
 
 Signedness is checked independently. `habramsohn/MSBA-Portfolio ... Task1Output.yxdb` stores four money columns as
 integers, made by parsing text such as `-54,509.8` up to the first comma. `relee713/alteryx Task1Output.yxdb` holds
 the same 13,101 rows with those columns as Doubles. Reading 2-byte values as signed matches the Doubles on every
-row of all four columns; reading them as unsigned (as sigilyx 0.4.2 does, giving 65,482 for −54) matches 2,001 rows
+row of all four columns; reading them as unsigned (giving 65,482 for −54) matches 2,001 rows
 of one column and 1,491 of another.
-
-The spec's "date flag byte" (a `0x00` before the first Date field in some files) is not needed either: with this
-integer rule every corpus file decodes without it, so the byte it explained was most likely the fourth byte of a
-`0x09` integer read as three.
 
 ### Other fixed types
 

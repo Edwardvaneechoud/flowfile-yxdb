@@ -37,7 +37,7 @@ def test_one_byte_integers_are_unsigned(tmp_path, ftype):
 
 
 def test_two_byte_integers_are_signed(tmp_path):
-    # sigilyx 0.4.2 reads this as 65482; the Double copy of the same public dataset proves -54.
+    # Read unsigned this would be 65482; the Double copy of the same public dataset proves -54.
     col = read_one(tmp_path, "Int64", [b"\x08\xca\xff", b"\x08\x30\x75"])
     assert col.to_list() == [-54, 30000]
 

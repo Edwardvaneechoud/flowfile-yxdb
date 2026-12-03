@@ -80,8 +80,8 @@ def test_negative_two_byte_integers_match_the_double_copy_of_the_same_data():
         assert ints[col].to_list() == expected, col
 
 
-def test_file_another_reader_refuses_equals_its_sibling_as_a_set_of_rows():
-    """relee713's Task2Output (refused by sigilyx 0.4.2) holds the same rows as Task3Output, minus 4 columns."""
+def test_task2_output_equals_its_sibling_as_a_set_of_rows():
+    """relee713's Task2Output holds the same rows as Task3Output, minus 4 columns."""
     task2 = fy.read_yxdb(corpus_file("relee713/alteryx", "Task2Output.yxdb"))
     task3 = fy.read_yxdb(corpus_file("relee713/alteryx", "Task3Output.yxdb")).select(task2.columns)
     key = pl.all().sort_by(task2.columns)

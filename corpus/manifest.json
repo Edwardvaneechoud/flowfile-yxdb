@@ -1,5 +1,5 @@
 {
- "description": "Public AMP-engine (E2) .yxdb files on GitHub used as a test corpus. The files are not part of this repository: scripts/fetch_corpus.py downloads each from its repository at the pinned commit and checks its SHA-256. records, field_types and digest are this reader's regression baseline (scripts/update_baseline.py); sigilyx_0_4_2 records how sigilyx 0.4.2 read the same file on 2026-12-02.",
+ "description": "Public AMP-engine (E2) .yxdb files on GitHub used as a test corpus. The files are not part of this repository: scripts/fetch_corpus.py downloads each from its repository at the pinned commit and checks its SHA-256. records, field_types and digest are this reader's regression baseline (scripts/update_baseline.py).",
  "files": [
   {
    "repo": "ABANISINGHA/Alteryx_workflows",
@@ -8,7 +8,6 @@
    "sha256": "40263690192dcb948e3403cc22399805be448f45f86b6e3250429bef4ed01f12",
    "size": 11796,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 100,
    "field_types": [
     "Int32",
@@ -23,7 +22,6 @@
    "sha256": "a81bc23879605a80702ece6cb2c8f760212442176c8490ce391c409cd8f2bfff",
    "size": 4632,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 43,
    "field_types": [
     "Date",
@@ -39,7 +37,6 @@
    "sha256": "c3788ecb5c5e284a3a8a1b5bc780910e167dc868d971be5159821460c6be10cf",
    "size": 11385,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 346,
    "field_types": [
     "V_WString"
@@ -53,7 +50,6 @@
    "sha256": "f0ee048237383eeb47e448bfe487c5f58ee739a15493ff48db12fc29ae976573",
    "size": 24339,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 346,
    "field_types": [
     "V_WString"
@@ -67,7 +63,6 @@
    "sha256": "d2d8f5dbc5f5a0215aa91837e5271fd611752ba34bbaf9a0cf407d294f427212",
    "size": 3138,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -82,7 +77,6 @@
    "sha256": "1bf4947c9d3b778025bdf986ce201b10db5dd7a058d6c079fee3888898caf516",
    "size": 5333,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -97,7 +91,6 @@
    "sha256": "81bcceb50f035bce9048dac978ff6937314498189ef01935b684bd035aeea3fb",
    "size": 4512,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -112,7 +105,6 @@
    "sha256": "ff0da08c460430459eafe2b66acfde9bed1f72a410958b8e700aa2e2484cab72",
    "size": 455,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -127,7 +119,6 @@
    "sha256": "eb40dadc09a9fb001f68361629849a43f9c6e146f8e4c3e899e6573454f0064f",
    "size": 17451,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -142,7 +133,6 @@
    "sha256": "6f245c6006146b6092d62ffa7288f9023a26d25d8982029b3a85891f1efccca8",
    "size": 3744,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -157,7 +147,6 @@
    "sha256": "02c9d50f1eae95e43d40f61ded50519d6c950d574d21b534fb6125fcc33382a2",
    "size": 4527,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 339,
    "field_types": [
     "V_WString"
@@ -171,7 +160,6 @@
    "sha256": "16b107369b9fbf224262c33b2058bebbc544f080d7627c7926df48b14852dee1",
    "size": 770,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -186,7 +174,6 @@
    "sha256": "287535bb27e00e7d0cbd24d729ae470e92c87152e612f6327e49fdbae91c03c6",
    "size": 457,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -201,7 +188,6 @@
    "sha256": "9a5c20336e88675d9d1e97fa485b7ada9bb08cfebf26354e82e455403099757b",
    "size": 455,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -216,7 +202,6 @@
    "sha256": "c049c9dd2a974f64e4039ee2d07a32031e213e4360a2b9b1d8a1638980df6319",
    "size": 16980,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -231,7 +216,6 @@
    "sha256": "d91c428aa437f43aba8a1ce35e4326a17c96d31c322c9ea8d248856c579340a4",
    "size": 1138,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -246,7 +230,6 @@
    "sha256": "4756878f100bc77c0edca1fb476ab3ef4f1e4c675d71d0f1b2323aba67a458ec",
    "size": 725,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -261,7 +244,6 @@
    "sha256": "b3a58ee7257401dcce83e7358a21f209ea3a7b8abd5a49a603faa08dd986fc84",
    "size": 658,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -276,7 +258,6 @@
    "sha256": "14f28dcee75c7a4034f9aba0b611fdc84eb57cfb0da2c9eef4458f3bdcd66e0c",
    "size": 7104,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -291,7 +272,6 @@
    "sha256": "540ef104d278c44e15092648f6c3a110d1d67ac606435a74907f945e4eb3dd37",
    "size": 506,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -306,7 +286,6 @@
    "sha256": "404ad05087e099ca159d4190a30c5e6a7de9314228a68a30fe6fbc5331230992",
    "size": 4577,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -321,7 +300,6 @@
    "sha256": "b73e29e96b9a18584b586eebfab87e32d0a3c60967054f1e3c1085b2139714a5",
    "size": 1028,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -336,7 +314,6 @@
    "sha256": "eb5eb3bdb94fb4924bc9750bfb9d96c6c77d498a3aea9c77835277475483b6f9",
    "size": 455,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -351,7 +328,6 @@
    "sha256": "a2d882c35b0f192644ba98d686f38b85fd037673192e2b9c38d736422f28d731",
    "size": 10744,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -366,7 +342,6 @@
    "sha256": "5c5fe77a32ca58be9316ad1482e847128971c5e4f9f8e7697667e6e7c29745f9",
    "size": 11627,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -381,7 +356,6 @@
    "sha256": "69627fc6eff02e0b9833a39b0c267bd21c8e72ded18f03b793982048ca3a3de0",
    "size": 13196,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -396,7 +370,6 @@
    "sha256": "64bbd6f6ba868f8834bbb696a48f392d37b8beccf7ed0f8f18fc085699d7916b",
    "size": 10097,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -411,7 +384,6 @@
    "sha256": "aaa9431b97d7eaff96730f4d115be3b522cdde8b0e0584955e249f5d014695ea",
    "size": 9949,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -426,7 +398,6 @@
    "sha256": "29e529806d58e85909d6914b7a794bee3530325b9e51590874078665348af8e8",
    "size": 3310,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -441,7 +412,6 @@
    "sha256": "e06a6ca47b29caf57994f3b306b448fd5634d0fdc5517c988a64eea2939288fb",
    "size": 20261,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -456,7 +426,6 @@
    "sha256": "12fdb6c209cc869a9a725fe80fb6947c06d441c40f3c89d8c0b12d6af841b607",
    "size": 1131,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -471,7 +440,6 @@
    "sha256": "7915381a197d34ab36a171bdc3193b05fe5b9bc5f18d55c4be7ca02da2fc2ffa",
    "size": 18100,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -486,7 +454,6 @@
    "sha256": "baeec5eff8c7702b0d944151f06d75b27391196fb1c84afce73f41cb5d81117d",
    "size": 210153,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 19999,
    "field_types": [
     "Int32",
@@ -501,7 +468,6 @@
    "sha256": "96dd999ab7b624f1c51684f9f51ee8d5e3f66d3313ac98f81fd23df0a9407a95",
    "size": 3019,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -516,7 +482,6 @@
    "sha256": "047c97bdc17e74181d00847c30e9ed4786d3ed18fd2eb0f81d6b6335a7c1f495",
    "size": 3979,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 317,
    "field_types": [
     "Int32",
@@ -531,7 +496,6 @@
    "sha256": "7eca4c3cb1eeb0ad8e174989dd795d4f7b4127a828a549a8f45cc87162ec320e",
    "size": 19984,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 2932,
    "field_types": [
     "Int32",
@@ -546,7 +510,6 @@
    "sha256": "0427426b2627648311d7860744aa01ba484a0f78c9061ae749c5ffe518ecab44",
    "size": 595,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -561,7 +524,6 @@
    "sha256": "41586f7612a7d27b84375e6162536cf5a483855ea0cc200aaef2b12c60d4eadc",
    "size": 8931,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -576,7 +538,6 @@
    "sha256": "58ffa514cd66e6562c309e515a8d019b4be557299e303da85697a4e4be60e764",
    "size": 8332,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -591,7 +552,6 @@
    "sha256": "083cbefe11509f0a08b174fc51cbed8d10f5bdc0c5e5bd71f0ba5624ec919fb3",
    "size": 5799,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -606,7 +566,6 @@
    "sha256": "4f1b1dea78920c999176d63266789654717663fe88083d53284fa87779ef7d65",
    "size": 11116,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -621,7 +580,6 @@
    "sha256": "3a30f216b753e3ade2f15af6f802d6567327335ef14bde0cd1ba50f6a368cf5e",
    "size": 81096,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 20000,
    "field_types": [
     "Int32",
@@ -636,7 +594,6 @@
    "sha256": "b1d89869879c269654c0407ebbda06b01f3453de8d5a7e4407a30982e8fb8f12",
    "size": 14173,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 2021,
    "field_types": [
     "Int32",
@@ -651,7 +608,6 @@
    "sha256": "56f908509118b791dbf1bca568fe445ea4386dd1b3d46102a56e295236aa90d1",
    "size": 2829,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 413,
    "field_types": [
     "Bool",
@@ -668,7 +624,6 @@
    "sha256": "e9943c3fda1b4e3f696fe2fad76dbcfe9a5e8784c7996a9e23bad1980ea26171",
    "size": 60801,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 14069,
    "field_types": [
     "Bool",
@@ -685,7 +640,6 @@
    "sha256": "37ef36b660a65de4897d4c8c398e51e22d8ddf913ca798aab7f565e03bcb1dae",
    "size": 1958,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 84,
    "field_types": [
     "Int32",
@@ -701,7 +655,6 @@
    "sha256": "185d1aa9c29c0ffd32d9396010d23cbcc2076e2645ed393ff2bdb6aca345c177",
    "size": 7389,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -716,7 +669,6 @@
    "sha256": "f7eaf44aef0b3269f07cb5c0be05e6d6ea7cac17dd5ab2e413e857e6413c7238",
    "size": 6080,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 514,
    "field_types": [
     "Int32",
@@ -732,7 +684,6 @@
    "sha256": "5df1743cfcc2e4d67fe6949d7df01f82be71b56bf2ade05951dd38a25ec99a94",
    "size": 92770,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 7493,
    "field_types": [
     "Int32",
@@ -748,7 +699,6 @@
    "sha256": "caa39753763e3987a993e6b4084416666300b612aae67da26fffa42511472b0c",
    "size": 525,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -763,7 +713,6 @@
    "sha256": "fe52c8565c9368f8f54dd07ddda4805965cb11bd16625a432011d960cf403ebe",
    "size": 13308,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -778,7 +727,6 @@
    "sha256": "b834d2100d6de6bca047fc368afa95cb4e1388b4c418a40813e0786e88967925",
    "size": 13916,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -793,7 +741,6 @@
    "sha256": "005d32f0a1c768cbae8759bd783e3c272d645a4277aa30c5980c824fb9a1c604",
    "size": 6944,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -808,7 +755,6 @@
    "sha256": "20ead3d7394f1c960f225cf403495d418abba020044180acf6b30a4ecdf4c56f",
    "size": 620,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5,
    "field_types": [
     "Int32",
@@ -823,7 +769,6 @@
    "sha256": "c3991569f65f1558e138b9ecdcd269d9a29eb07a18a5fc6654ef93346a40aef6",
    "size": 535,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5,
    "field_types": [
     "Int32",
@@ -838,7 +783,6 @@
    "sha256": "18b15ba5bf3648a5e0a07b3f4d0d0c0a4ebb4576b98874bb4f3975ffbbaa5b45",
    "size": 18085,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -853,7 +797,6 @@
    "sha256": "6932356a4490e77039def43fdffbecaf1802b0ad3fe09219c2e1589ef5544fab",
    "size": 19595,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -868,7 +811,6 @@
    "sha256": "02b28823218ff7637cbcec3fe6145527bbca18725ab88dc0989a6653932c5f17",
    "size": 338,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 0,
    "field_types": [
     "Int32",
@@ -883,7 +825,6 @@
    "sha256": "dd016f78e6d2eacab67cc973ee0f59470af5a4acfbeca78e8ede6d5e0437f363",
    "size": 39164,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 6760,
    "field_types": [
     "V_WString"
@@ -897,7 +838,6 @@
    "sha256": "1e42843ed5a561046d83ae429d089e53570bdc5de8b6c5645c10a0bd8d444d3d",
    "size": 3870,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -912,7 +852,6 @@
    "sha256": "389cc48715dcd494dbd5ee5c7f5285b4aad59f79b6a993c36d50c8209a3e95d1",
    "size": 7792,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -927,7 +866,6 @@
    "sha256": "315cabea2e0c1433726248c644e270afc0c9d554ffdc3ab0fc0a7f229c62d847",
    "size": 10556,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -942,7 +880,6 @@
    "sha256": "3461e5469cc3f5223df52466f88c2dd1eb20cf3b06a9ef200ab4b2a39dc20006",
    "size": 893,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -957,7 +894,6 @@
    "sha256": "ccccff2c5e2aabe250bf8d21ec329f9b79f1e76f91087beaf04249d62fe8bf4c",
    "size": 14250,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -972,7 +908,6 @@
    "sha256": "c3284b36a210b9ae2d0dd5948c77fb127937d9a7e778dddbd792957f56914ff1",
    "size": 19239,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Bool",
@@ -987,7 +922,6 @@
    "sha256": "8ad6f216ef4b2460c16afcbd047ef173270dbc89fb223e603cff916133ae2a92",
    "size": 12389,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5,
    "field_types": [
     "V_WString"
@@ -1001,7 +935,6 @@
    "sha256": "b85dfe922028b0759aa039ba4da3e1a2d717b757ae75a0e9fffb9f1addde5a65",
    "size": 3066,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 142,
    "field_types": [
     "V_WString"
@@ -1015,7 +948,6 @@
    "sha256": "4d2489fa47306f64c80d187d4dc4609e0c7f54d2deb2a3e48cc5503d490fbdeb",
    "size": 16809,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1000,
    "field_types": [
     "V_WString"
@@ -1029,7 +961,6 @@
    "sha256": "156376ee57ddc063571b5af41dc6000db4433596f0934c3c7c33bf884503246d",
    "size": 63078,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 4758,
    "field_types": [
     "Double",
@@ -1044,7 +975,6 @@
    "sha256": "83b034730634ed0a81b95eabce6b928c3d67f69113487eed6030d8491b7437f8",
    "size": 704,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5,
    "field_types": [
     "Int16",
@@ -1059,7 +989,6 @@
    "sha256": "6aa39e917c094ac11f3dddd6155d9c1fc4fc6d966d5913a1aa53b232ae887f14",
    "size": 60907850,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1012364,
    "field_types": [
     "Date",
@@ -1077,7 +1006,6 @@
    "sha256": "bc3eeda4369c0211700621a2b91ce9875595ba003d7695f31692b0468f87a2dd",
    "size": 3443255,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int32",
@@ -1093,7 +1021,6 @@
    "sha256": "4d51932b12f5aae5f5ace6ec55a46948128a84ca428c893ee3ec5fac687bf161",
    "size": 22357999,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 26751,
    "field_types": [
     "Bool",
@@ -1109,7 +1036,6 @@
    "sha256": "6439182c1786b99fbe3725ffdc28853d129791ad53c1168319bced80f2631989",
    "size": 24369982,
    "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
-   "sigilyx_0_4_2": "refuses",
    "records": 1328524,
    "field_types": [
     "Date",
@@ -1127,7 +1053,6 @@
    "sha256": "9d54553de8e34bfb501233ce419ddb13281f0d4be6d39994abf07f8f75486d45",
    "size": 442,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 4,
    "field_types": [
     "Date",
@@ -1143,7 +1068,6 @@
    "sha256": "875bb3399ed4acc8b7c7f12f4b32b842a8e6a9962ea560fe35010967ee788cc3",
    "size": 534,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int32",
@@ -1158,7 +1082,6 @@
    "sha256": "0016c205e7983f71438dcbd22101cdf559a0b3dcb7640e9d13db7c6aff535d48",
    "size": 69640,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 16900,
    "field_types": [
     "Int32",
@@ -1173,7 +1096,6 @@
    "sha256": "0eedd7360cdf94c29d682d8d6bc1168f680bb24c31eb051f0e1127de12721db9",
    "size": 7119,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1011,
    "field_types": [
     "Int32",
@@ -1188,7 +1110,6 @@
    "sha256": "a674bd1e545fa834b18b46e983f55dbf7b841d15017d44ec15eac65d7255bba4",
    "size": 45403,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1000,
    "field_types": [
     "V_String"
@@ -1202,7 +1123,6 @@
    "sha256": "bfd29cb89eb2fa9f8bc33f4638b42bac45a1ffe5ec0fa972747d79d776380b45",
    "size": 7959,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 250,
    "field_types": [
     "Double",
@@ -1217,7 +1137,6 @@
    "sha256": "261693ab15a1a05f1afe484eb21e47568f1dc2aeb6b7059111975180bf81563f",
    "size": 391,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2,
    "field_types": [
     "Int64",
@@ -1232,7 +1151,6 @@
    "sha256": "8a90e3079a89b429de4e930b5f4a72f06018a830d70e70df4f227c5ff322fdf8",
    "size": 284,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int64"
@@ -1246,7 +1164,6 @@
    "sha256": "d9d69b2fdb01a9e2acf69bcf6d404843826b5581ca8888d44deca4ece23af056",
    "size": 277,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int64"
@@ -1260,7 +1177,6 @@
    "sha256": "0e77f6c40341151566395de5b337c412c58c91e0cf52051e24d60a7cc9901d90",
    "size": 347,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Double",
@@ -1275,7 +1191,6 @@
    "sha256": "292993299d7d9d9f914de39488c290d97230d575d19b8a4dba97392f54c29683",
    "size": 231,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 0,
    "field_types": [
     "Int64"
@@ -1289,7 +1204,6 @@
    "sha256": "fbc5b83fd88256eba152f79afe1811795b6e585831fc65225697dbcd681c8530",
    "size": 268,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 1,
    "field_types": [
     "Int64"
@@ -1303,7 +1217,6 @@
    "sha256": "a4da00172b896d7d53ddc6ea689ce61fe2446e962554ae8739257c0870cfcf6c",
    "size": 265,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int64"
@@ -1317,7 +1230,6 @@
    "sha256": "8df7a129048d7d098ae88799cd6cdf83ecf04d636045569c0dd16e1236322fc1",
    "size": 124195,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2020,
    "field_types": [
     "Double",
@@ -1332,7 +1244,6 @@
    "sha256": "9de9cb9d70664e169f6813734224e9cd2a9b715c0c8934a520d3ae77d1144ebb",
    "size": 3000023,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 21025,
    "field_types": [
     "Int32",
@@ -1348,7 +1259,6 @@
    "sha256": "b06b54bf232f0e7889bd6bad96a45dde952aa0b95aeb721f63d6a19fd4db19e5",
    "size": 38363,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 3407,
    "field_types": [
     "Int64",
@@ -1364,7 +1274,6 @@
    "sha256": "dec8f038dcce4a07ea425f8711c967134c4ccc31300cd51bc38d824f7730cae2",
    "size": 133847,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 11332,
    "field_types": [
     "Int64",
@@ -1380,7 +1289,6 @@
    "sha256": "4c2d1c7808474532a5863868dcccf2df546d1d114918f57ca3133fd3f52fa29b",
    "size": 21856,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 302,
    "field_types": [
     "Double",
@@ -1395,7 +1303,6 @@
    "sha256": "acb2cc69c41098be0bc805a12143a7908bcf50eb9631cd6ed4bd4f863fd1ad20",
    "size": 88472,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2678,
    "field_types": [
     "Double",
@@ -1410,7 +1317,6 @@
    "sha256": "95876acd7f6252c8d80760dbad3a2f018b58a58aca515c493c44369e02722cd2",
    "size": 2265,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 21,
    "field_types": [
     "Byte",
@@ -1428,7 +1334,6 @@
    "sha256": "c2dd7e04f3f3f55d0b2fe3401057db07f4096f9171786f37af6c5cb28be6bfc3",
    "size": 5750,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 82,
    "field_types": [
     "Double",
@@ -1444,7 +1349,6 @@
    "sha256": "5ae0e644c1f834f15e26e20ef84f4711892d0948c663bab4b13751fff653437a",
    "size": 2102,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 9,
    "field_types": [
     "Byte",
@@ -1462,7 +1366,6 @@
    "sha256": "c827410d278c6752212b0c9b9d5671684b01f57180ad66293ba847236d7a663f",
    "size": 4428,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 100,
    "field_types": [
     "Double",
@@ -1478,7 +1381,6 @@
    "sha256": "5c411cf4cc2594300ee087f83f9b89ae5667b8a1ccadc5a48a6f403d0cacd9bf",
    "size": 352,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5,
    "field_types": [
     "Date",
@@ -1493,7 +1395,6 @@
    "sha256": "88967def92b49e2a7a9f34f8aee76079a2dc405f8aa43916bf14d99e7a53afc2",
    "size": 30379,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2319,
    "field_types": [
     "Date",
@@ -1509,7 +1410,6 @@
    "sha256": "509752a5113603749768e443caf9c35432c444618e66717e088eeb045136cc96",
    "size": 52055,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 3721,
    "field_types": [
     "Date",
@@ -1525,7 +1425,6 @@
    "sha256": "4837c26fd2268b81e703b74a34952bcc8339e8f3fa5e828756a22fcd4a07f77a",
    "size": 23750,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1512,
    "field_types": [
     "V_String"
@@ -1539,7 +1438,6 @@
    "sha256": "8b89e6719ae20a32b8bf6c5d2ba62da98f6d2ece674e8820cf0d2f86cf4d216e",
    "size": 3613,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2,
    "field_types": [
     "DateTime",
@@ -1556,7 +1454,6 @@
    "sha256": "05f6e1a92b1fdd909d4dcf13b0a6e6f9cd6f0fa93e23c6ccf000f22d28192933",
    "size": 690,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 6,
    "field_types": [
     "V_String"
@@ -1570,7 +1467,6 @@
    "sha256": "c14482bc27b10cf54b0097799dc29d7ff9873f74aa63740c9be4f877fac40c58",
    "size": 625,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Double",
@@ -1585,7 +1481,6 @@
    "sha256": "d6b0f34220fba4581f484477893b8c5b6d82b76eba26445870a5a5e2036b6921",
    "size": 28417,
    "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
-   "sigilyx_0_4_2": "same values",
    "records": 298,
    "field_types": [
     "Double"
@@ -1599,7 +1494,6 @@
    "sha256": "57002abea2489879d4e42ee596d141c431efc89fc264c619fe434a948fbc343c",
    "size": 37726,
    "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
-   "sigilyx_0_4_2": "same values",
    "records": 1426,
    "field_types": [
     "Double",
@@ -1616,7 +1510,6 @@
    "sha256": "093f1ae6ae45170f24c5e343575001955e14e8eb0f0bae4a150db4f36ec85046",
    "size": 1652786,
    "source": "GitHub search for RunWithE2 workflows (2026-12-02)",
-   "sigilyx_0_4_2": "same values",
    "records": 18319,
    "field_types": [
     "Date",
@@ -1634,7 +1527,6 @@
    "sha256": "28e62a8dea1355f387a7cf89eecf384886c154afa211978bde2577bd3fe1ea05",
    "size": 1110866,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "reads negative 2-byte integers as positive",
    "records": 13101,
    "field_types": [
     "Date",
@@ -1652,7 +1544,6 @@
    "sha256": "7dfb79432fde920670425606f24229afd713e82e165875469814cd917faf76c3",
    "size": 222070,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 5738,
    "field_types": [
     "Date",
@@ -1669,7 +1560,6 @@
    "sha256": "7ab36db86d50b3aec6ec6620a3098a8c8b1a9fe031dd7b87359e4d3816cea66f",
    "size": 318764,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 5738,
    "field_types": [
     "Bool",
@@ -1688,7 +1578,6 @@
    "sha256": "c47d2db646cc237b60fcf31ee0064ccfe00e84042c050eec6fffaeb2ba8d29d4",
    "size": 7941,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 249,
    "field_types": [
     "Double",
@@ -1703,7 +1592,6 @@
    "sha256": "244496a4427c478aa0fc65c7d7009dc3959643d501b82f36785333e069ccb067",
    "size": 6593,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 798,
    "field_types": [
     "Int64",
@@ -1719,7 +1607,6 @@
    "sha256": "e1157c95e5a1d5dc020029fa3bd7712a108404d1a1c67cc88d58843c48e467b7",
    "size": 81046,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Blob"
@@ -1733,7 +1620,6 @@
    "sha256": "57a7619be2b44cb7a7cacbafd964852f780f7e9694b00d48bfecd61b6a3db3d1",
    "size": 1191,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 10,
    "field_types": [
     "V_WString"
@@ -1747,7 +1633,6 @@
    "sha256": "054a6a93e80899ba3ee529a74db336fa7063d932803bef74167fbc10a57391a7",
    "size": 514,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 3,
    "field_types": [
     "Int64",
@@ -1762,7 +1647,6 @@
    "sha256": "c07530fe89c5b1ee572eb66dd57998247176dd79070eefba3fe869b6270d7c1f",
    "size": 47203,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1500,
    "field_types": [
     "Date",
@@ -1781,7 +1665,6 @@
    "sha256": "388286a3d868b0c295ac4a96177d6fc4b237dff016c3a3d99175af2c75feada1",
    "size": 151134,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 4986,
    "field_types": [
     "Byte",
@@ -1799,7 +1682,6 @@
    "sha256": "660e0671fbc915e4fafd5da7db6a0d767ee9397f4d6b6d84091eeab9d78235fb",
    "size": 788389,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 12420,
    "field_types": [
     "Date",
@@ -1816,7 +1698,6 @@
    "sha256": "3995300f84054fb97dd0eec93e3d9fd11550d1bcde51dcfcc0e0a9a8db995a38",
    "size": 461519,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "SpatialObj"
@@ -1830,7 +1711,6 @@
    "sha256": "e50b34380767529b8689d1e09c041e6acb4d7bd4e43f2f403ef064b4dc0365d2",
    "size": 8366626,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 16,
    "field_types": [
     "SpatialObj",
@@ -1845,7 +1725,6 @@
    "sha256": "6e55cea03775f6e8b294a489dab1cec15967413ea1deaacb17d0f0907f63f9a4",
    "size": 6458,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "V_WString"
@@ -1859,7 +1738,6 @@
    "sha256": "d3b54fa3a7d9e405ebf4787076db2fb15652fb8f2e3c7bc3dcebb2a3fb541856",
    "size": 159066,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 9633,
    "field_types": [
     "String",
@@ -1874,7 +1752,6 @@
    "sha256": "5d58f1440e8773d8dec3bc3179cb48afd02547f144cefa5e9aee1110dcc27c2c",
    "size": 3764097,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 12,
    "field_types": [
     "Blob",
@@ -1891,7 +1768,6 @@
    "sha256": "b797b50d13ed4b497afacee218a85111ccef11872f0db7444c785b62f770f71f",
    "size": 450649,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Blob",
@@ -1906,7 +1782,6 @@
    "sha256": "0ad2c3ed864fd2014f602d4bde75483f7fee3f036b3dd14554ffaf97abc3e9c0",
    "size": 5348,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 85,
    "field_types": [
     "Double",
@@ -1923,7 +1798,6 @@
    "sha256": "cba941f4c634071a81ab9c41f36374ae5a19c66075e299fd139124b4a09900cc",
    "size": 621,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 10,
    "field_types": [
     "Int32",
@@ -1938,7 +1812,6 @@
    "sha256": "75f56d31d753b576bed9987c74b2cb46518c6f86d0eb890a01b8ed65d23089c4",
    "size": 41243,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 793,
    "field_types": [
     "DateTime",
@@ -1954,7 +1827,6 @@
    "sha256": "78e6f9954878d6f2b4e77024b648fa49f03e2b0f8d079adb5beff8cacdd0aa59",
    "size": 593729,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5009,
    "field_types": [
     "DateTime",
@@ -1971,7 +1843,6 @@
    "sha256": "b61104a9895b76bc02ef21d1c8f6846077082f13323a9a19a46a6cff4819d7d9",
    "size": 1246096,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 73517,
    "field_types": [
     "DateTime",
@@ -1987,7 +1858,6 @@
    "sha256": "e68fc1f7a8771eab5a6c1637e827c7f1406c91180a24e5658b1fdd8dd7b1942e",
    "size": 108788,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 2000,
    "field_types": [
     "Float",
@@ -2003,7 +1873,6 @@
    "sha256": "8a578cf741075e25df184bcd3eb5bfae3effa1f5e8835e95a01ae240212b41d2",
    "size": 3744623,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 56164,
    "field_types": [
     "Date",
@@ -2021,7 +1890,6 @@
    "sha256": "4b69d667a6d262b6bd992a90bf8500c9c56c3a047f71f9dec3d5efb0c4e4e474",
    "size": 1204,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "V_String"
@@ -2035,7 +1903,6 @@
    "sha256": "763b19e40aaeafedac382e6492d6b2dd5e17a5d20f4d699240d2c248e3e28bc2",
    "size": 5645,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 14,
    "field_types": [
     "Double",
@@ -2051,7 +1918,6 @@
    "sha256": "88e95bc630608fa933ad212ed3d5a2d35b282b54d4686ee34984b8b101544da2",
    "size": 64423,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 216,
    "field_types": [
     "Double",
@@ -2067,7 +1933,6 @@
    "sha256": "80749e132037ab6449b1ea51f5f4e52d1ae3013ab2dc2c0b661b5133e07d8d1e",
    "size": 29227,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 3914,
    "field_types": [
     "V_String"
@@ -2081,7 +1946,6 @@
    "sha256": "ef80391e108626d4b2329d7e01ef594308a37a9990f1ab59b30e68d6ab2ae100",
    "size": 23149,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1950,
    "field_types": [
     "V_String"
@@ -2095,7 +1959,6 @@
    "sha256": "33dfc8d045ba81df9d1a012112ad52856ac494f80c1784bf7ec386cfcca39bda",
    "size": 981,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 11,
    "field_types": [
     "Double",
@@ -2111,7 +1974,6 @@
    "sha256": "22f73d800087650a7ae254b60d2a621677b732dd878f94e18efcdd9bb1a3c4a8",
    "size": 17148,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 625,
    "field_types": [
     "Double",
@@ -2126,7 +1988,6 @@
    "sha256": "32bcbcd8019e9457a1d74e5b77bc68aeede2a3a55a8ef2201e61cc61031d78a6",
    "size": 361,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 2,
    "field_types": [
     "Int64",
@@ -2141,7 +2002,6 @@
    "sha256": "a6694490cfba00033c4dc65a2242fd45eebb281d0c2fecb52b26f3fd609b1f18",
    "size": 413,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 6,
    "field_types": [
     "Int64",
@@ -2156,7 +2016,6 @@
    "sha256": "b39d8516fb12922e509a2b7ecef27b3cc59ea2d672aee703d73e768f5cf340ec",
    "size": 580,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 12,
    "field_types": [
     "Int64",
@@ -2171,7 +2030,6 @@
    "sha256": "7b32cbda58e24d75de7db6a8b355731efe081c171f661307e6e964e22cb8b8c4",
    "size": 11000981,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 200000,
    "field_types": [
     "Bool",
@@ -2191,7 +2049,6 @@
    "sha256": "9291a2eb0e072dbfb8b49757b5f06374d6ef8af1470921b1ad05c254ddb16262",
    "size": 1525215,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 1351,
    "field_types": [
     "Int32",
@@ -2207,7 +2064,6 @@
    "sha256": "2283ccc00cf9a39023c5fc6649c87b7a8f8a94626af99b4e9a0b5e8924d00f36",
    "size": 3825760,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 10175,
    "field_types": [
     "V_String"
@@ -2221,7 +2077,6 @@
    "sha256": "43925fb1ddcb7dc574e5a1dd3c0b7c51af66a72460bfce20f8951fc63e2c56bb",
    "size": 1376750,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 13101,
    "field_types": [
     "Date",
@@ -2239,7 +2094,6 @@
    "sha256": "5eeddc560976e28ca8a1302887a6e5d667f0bde996dc58bc779040c4bc5dddb3",
    "size": 1158622,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 8365,
    "field_types": [
     "Date",
@@ -2259,7 +2113,6 @@
    "sha256": "346e8bfb74546647d72014dc300eba4e7cd6acb7f135dc14766978b83d39b6de",
    "size": 1262047,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 8365,
    "field_types": [
     "Bool",
@@ -2280,7 +2133,6 @@
    "sha256": "937f98169092b0c23c6bf35220bbd5f3ae4c3ecadd50df324b817eb6323c0331",
    "size": 1282226,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 18319,
    "field_types": [
     "Date",
@@ -2297,7 +2149,6 @@
    "sha256": "e9f99982ca88c67af53b53ddcee2eaaff5994f47470af3e5d4a772c47026f0dd",
    "size": 7564258,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 108646,
    "field_types": [
     "V_String"
@@ -2311,7 +2162,6 @@
    "sha256": "56c8235c4dc118abcf89ac144814dbc6dc9ec0d7e8a2ebf29f1f68b6bc67a927",
    "size": 1536884,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 44175,
    "field_types": [
     "V_String"
@@ -2325,7 +2175,6 @@
    "sha256": "04e773a4212388cbff882102d0b77e16c1c38c47f895ea4ce2ca24226c00a7c5",
    "size": 3794773,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 64471,
    "field_types": [
     "V_String"
@@ -2339,7 +2188,6 @@
    "sha256": "cfb9789abbee56d3dea244f58c8dce6fcb9992175017f34e6eb1a8e7a9e85ba3",
    "size": 159410,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 5296,
    "field_types": [
     "Double",
@@ -2355,7 +2203,6 @@
    "sha256": "1099621aa7f5ba0fe48a1377d3146dc5ecd21f07476e0c71a21e404c8a7d9fcf",
    "size": 4100774,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 1000000,
    "field_types": [
     "Int32",
@@ -2370,7 +2217,6 @@
    "sha256": "17d6a9205fb846a4e29e911d083c21b8421ffcc35743d39a31ef1e3abbc0be4f",
    "size": 1441,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 3,
    "field_types": [
     "Int32",
@@ -2386,7 +2232,6 @@
    "sha256": "4577ab0b59b4f1b052052bf334a8ded3d26f692f1966af08c9998b460bb6e50a",
    "size": 5229,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1176,
    "field_types": [
     "V_String"
@@ -2400,7 +2245,6 @@
    "sha256": "a00779e2e06d4213c64e925a4ab8c7e34ba7ae44362bcea5ed8a1de5c3f0a89a",
    "size": 6426,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 96,
    "field_types": [
     "Int32",
@@ -2416,7 +2260,6 @@
    "sha256": "c5ff454ee3805c2048c9d7f6b68845bf95d2d6971f14b335179c8d6bd38995fc",
    "size": 564,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 21,
    "field_types": [
     "V_String"
@@ -2430,7 +2273,6 @@
    "sha256": "84787b23df0cb3d29e5b7713a198c81be15e5f49d2357b8144982d257466f5ed",
    "size": 883,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Int16",
@@ -2446,7 +2288,6 @@
    "sha256": "6a41c1522c60d1d2b778fd7a3c3d220163b46219f966329747ce67cdd4d999f4",
    "size": 1345712,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "refuses",
    "records": 87524,
    "field_types": [
     "Bool",
@@ -2464,7 +2305,6 @@
    "sha256": "94a4dd22c6a0331e4561626f603fe9bbdb4a8c422d52e053597308603a16ed9f",
    "size": 3889,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 50,
    "field_types": [
     "Double",
@@ -2480,7 +2320,6 @@
    "sha256": "87f87e9b1eb00a26e9b7520fff10f47ab75e58ebfa18024a982b51444ca3c849",
    "size": 5113,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 22,
    "field_types": [
     "Date",
@@ -2497,7 +2336,6 @@
    "sha256": "f141d573e2b1067ea069b0c6cbc43c54a2cfacccebb265197c855841fc40a839",
    "size": 8062,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1230,
    "field_types": [
     "Int32",
@@ -2512,7 +2350,6 @@
    "sha256": "ccc37a4e8d89318edec97e796d8aef50584a7f7d4f220cc61a6e372c51ad9c1f",
    "size": 12168038,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 558715,
    "field_types": [
     "Int16",
@@ -2528,7 +2365,6 @@
    "sha256": "d80b328270b34289f361cb199d6f0c545b2f503d7db653e4b460dd75c79017d6",
    "size": 396,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Double",
@@ -2543,7 +2379,6 @@
    "sha256": "f2b25ba716e3dd824000b3e2291a95f3b31ba2e769abe7eb3117c692a49d03e2",
    "size": 1289,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Double",
@@ -2559,7 +2394,6 @@
    "sha256": "32764f3265955730514a8d87f177cec2d0ae34e3738c6d8e3b8bc655cc830b18",
    "size": 462,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "Float",
@@ -2574,7 +2408,6 @@
    "sha256": "a6574825a2a4edc46311a0ec358bbc0cc63c02ca940e5618041a65b137bebe5e",
    "size": 1073,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 58,
    "field_types": [
     "Double",
@@ -2589,7 +2422,6 @@
    "sha256": "8f63e157853f84db7255e56cb6da45b5062bf2065241e8ec68291bf439395be5",
    "size": 436,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 8,
    "field_types": [
     "V_String",
@@ -2604,7 +2436,6 @@
    "sha256": "7b75e18714785b5570c1153f0929ae180849bf291ff3c03462da7c7f2fb32776",
    "size": 570,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 18,
    "field_types": [
     "V_WString"
@@ -2618,7 +2449,6 @@
    "sha256": "2f79a4581cc57c5dbbf7f6ddc36b67e4c09cf4c02d05496532a15924df2457b5",
    "size": 8743,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 500,
    "field_types": [
     "V_String"
@@ -2632,7 +2462,6 @@
    "sha256": "92ad03917b413a6096025d7048b70abcb19967f4b7932006e6bc748064c1b581",
    "size": 16972,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1500,
    "field_types": [
     "Double",
@@ -2647,7 +2476,6 @@
    "sha256": "ff26a014699ea72e1fa9e0d29a3f0e7b26fa42bf048f924aac8a4f5c55e71a16",
    "size": 44171,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 299,
    "field_types": [
     "V_String"
@@ -2661,7 +2489,6 @@
    "sha256": "55aaf8343a1f168f4ee044b75cf8019828a0706b339e417d6264c9a55165de5b",
    "size": 5474,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "V_String"
@@ -2675,7 +2502,6 @@
    "sha256": "31b2f93f3756b03526300eba325fa3c5418a9a3053809aed17759bfaa17b247d",
    "size": 13986,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 607,
    "field_types": [
     "V_String"
@@ -2689,7 +2515,6 @@
    "sha256": "21d403b9f4015fcf13c19fcb98a7c81cf3257c0d3e32f119bd846f32047942d2",
    "size": 40946,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1000,
    "field_types": [
     "Double",
@@ -2704,7 +2529,6 @@
    "sha256": "a2cbe94c18d882ed16e289ae9a7971ae699271c1750ba34ec5be9c063dbacc71",
    "size": 552847,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 20093,
    "field_types": [
     "Double",
@@ -2720,7 +2544,6 @@
    "sha256": "c53a756a87f0f903d868926fb5179fe1ce3cec49f9a0deb84dd051b19726d4ad",
    "size": 130943,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1188,
    "field_types": [
     "Date",
@@ -2736,7 +2559,6 @@
    "sha256": "88e8d19624a08c4e3711d9eddee3a66cde0f1add6011274345e7dd6d438f3cd5",
    "size": 1047,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 58,
    "field_types": [
     "Double"
@@ -2750,7 +2572,6 @@
    "sha256": "d345339823ba271bbd61abb604c9227c8bc39c814b2eae582c2fd2d0f9b4d026",
    "size": 604,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 7,
    "field_types": [
     "Double"
@@ -2764,7 +2585,6 @@
    "sha256": "718ac75fdcbf6db3dec28e4e2593a55c37ad6e22f15d5dbafc0b88b6fb56e2d2",
    "size": 806,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 3,
    "field_types": [
     "Double",
@@ -2779,7 +2599,6 @@
    "sha256": "9042ef46359d12920802727bf4376c14fc11c46b2996228a00ca7634ed44e436",
    "size": 6377,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 1,
    "field_types": [
     "V_String"
@@ -2793,7 +2612,6 @@
    "sha256": "27504e50aff8fc3a70c04689de4e5c97493a1f2dc60a601c7faf1749c7f16740",
    "size": 1023883,
    "source": "YXDB-Sources index (2026-09-20)",
-   "sigilyx_0_4_2": "same values",
    "records": 93774,
    "field_types": [
     "Int32",

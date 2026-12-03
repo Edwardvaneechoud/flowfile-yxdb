@@ -51,6 +51,10 @@ test-command = 'pytest {project}/tests -m "not corpus" -p no:cacheprovider'
 [tool.cibuildwheel.macos]
 archs = ["arm64", "x86_64"]
 
+[tool.cibuildwheel.windows]
+# Polars ships no 32-bit Windows wheel, so a win32 build cannot be tested.
+archs = ["AMD64"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = [
