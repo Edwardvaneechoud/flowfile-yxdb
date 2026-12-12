@@ -94,7 +94,7 @@ class E1File:
     """An open E1 file, memory-mapped. Use as a context manager, or call ``close()``."""
 
     def __init__(self, path: str | os.PathLike):
-        self.path = os.fspath(path)
+        self.path = os.path.expanduser(path)
         self._fh = open(self.path, "rb")
         try:
             head = self._fh.read(HEADER_SIZE)

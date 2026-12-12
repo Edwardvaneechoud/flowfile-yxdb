@@ -1,6 +1,6 @@
 [project]
 name = "flowfile-yxdb"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read Alteryx .yxdb files (classic and AMP engine) into Polars, strictly: a record that does not decode raises instead of turning into nulls."
 authors = [{ name = "Edward van Eechoud", email = "evaneechoud@gmail.com" }]
 license = "MIT"

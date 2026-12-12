@@ -10,6 +10,7 @@ import zlib
 
 import polars as pl
 import pytest
+from spatial_builder import parse_wkb, signed_area
 from support import frame_digest, load_manifest, local_path
 
 import flowfile_yxdb as fy
@@ -169,6 +170,57 @@ def test_spatial_polygons_lie_inside_their_region():
     for shape in df["SpatialObj_County"]:
         kind, xmin, ymin, xmax, ymax = struct.unpack_from("<idddd", shape)
         assert kind == 5 and -71.2 < xmin < xmax < -66.8 and 42.9 < ymin < ymax < 47.5
+
+
+def _esri_rings(shape: bytes) -> list[list[tuple[float, float]]]:
+    nparts, npoints = struct.unpack_from("<ii", shape, 36)
+    starts = list(struct.unpack_from(f"<{nparts}i", shape, 44)) + [npoints]
+    base = 44 + 4 * nparts
+    return [
+        [struct.unpack_from("<dd", shape, base + 16 * i) for i in range(a, b)]
+        for a, b in zip(starts, starts[1:], strict=False)
+    ]
+
+
+def _bbox(ring):
+    return min(x for x, _ in ring), min(y for _, y in ring), max(x for x, _ in ring), max(y for _, y in ring)
+
+
+def test_every_spatial_value_converts_to_wkb_without_losing_a_vertex():
+    """Points keep their bytes; a polygon's rings come back whole, each hole in a clockwise ring that bounds it.
+
+    One Maine county has a ring of four collinear points (zero area): it is kept, as a hole.
+    """
+    checked = 0
+    for entry in MANIFEST:
+        p = local_path(entry)
+        names = [f.name for f in fy.read_schema(p) if f.type == "SpatialObj"] if p.exists() else []
+        if not names:
+            continue
+        raw, converted = fy.read_yxdb(p).select(names), fy.read_yxdb(p, spatial="wkb").select(names)
+        for name in names:
+            for shape, out in zip(raw[name], converted[name], strict=True):
+                if shape is None:
+                    assert out is None
+                    continue
+                kind, value = parse_wkb(out)
+                checked += 1
+                if kind == "Point":
+                    assert struct.pack("<idd", 1, *value) == shape
+                    continue
+                assert kind in ("Polygon", "MultiPolygon")
+                polygons = [value] if kind == "Polygon" else value
+                rings = _esri_rings(shape)
+                assert sorted(r for poly in polygons for r in poly) == sorted(rings)
+                assert len(polygons) == sum(signed_area(r) < 0 for r in rings)
+                for shell, *holes in polygons:
+                    sx0, sy0, sx1, sy1 = _bbox(shell)
+                    assert signed_area(shell) < 0
+                    for hole in holes:
+                        hx0, hy0, hx1, hy1 = _bbox(hole)
+                        assert signed_area(hole) >= 0 and sx0 <= hx0 and sy0 <= hy0 and hx1 <= sx1 and hy1 <= sy1
+    if not checked:
+        pytest.skip("no file with a SpatialObj column fetched")
 
 
 def test_fixed_decimals_satisfy_the_profit_formula():

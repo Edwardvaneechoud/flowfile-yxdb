@@ -9,7 +9,7 @@ import pytest
 from e1_builder import build_e1, record_bytes, write_e1
 
 import flowfile_yxdb as fy
-from flowfile_yxdb import _accel, e1
+from flowfile_yxdb import _accel, e1, reader
 
 pytestmark = pytest.mark.usefixtures("impl")
 
@@ -138,6 +138,21 @@ def test_scan_and_schema_work_for_e1(tmp_path):
     assert out["s"].to_list() == ["r7", "r8", "r9"]
 
 
+def test_scan_limit_decodes_no_bigger_batches_than_the_limit(tmp_path, monkeypatch):
+    path = write_e1(tmp_path / "t.yxdb", [("i", "Int32")], [[i] for i in range(50)])
+    sizes = []
+    real = reader.iter_batches
+
+    def spy(p, batch_size, **kwargs):
+        sizes.append(batch_size)
+        return real(p, batch_size, **kwargs)
+
+    monkeypatch.setattr(reader, "iter_batches", spy)
+    assert fy.scan_yxdb(path).limit(2).collect()["i"].to_list() == [0, 1]
+    assert sizes and max(sizes) == 2
+    assert fy.scan_yxdb(path).limit(40).filter(pl.col("i") > 35).collect()["i"].to_list() == [36, 37, 38, 39]
+
+
 def test_not_a_yxdb_file_is_refused(tmp_path):
     path = tmp_path / "x.yxdb"
     path.write_bytes(b"PK\x03\x04 a zip, not a yxdb" + bytes(600))
@@ -179,3 +194,11 @@ def test_block_header_bit_marks_uncompressed_blocks(tmp_path):
     assert struct.unpack_from("<I", data, pos)[0] & 0x80000000
     (tmp_path / "t.yxdb").write_bytes(bytes(data))
     assert fy.read_yxdb(tmp_path / "t.yxdb")["i"].to_list() == [5]
+
+
+def test_a_leading_tilde_is_the_home_directory(tmp_path, monkeypatch):
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("USERPROFILE", str(tmp_path))
+    write_e1(tmp_path / "home.yxdb", [("id", "Int32")], [[1]])
+    assert fy.yxdb_format("~/home.yxdb") == "e1"
+    assert fy.read_yxdb("~/home.yxdb")["id"].to_list() == [1]

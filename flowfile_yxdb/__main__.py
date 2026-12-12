@@ -19,6 +19,9 @@ def main(argv: list[str] | None = None) -> int:
     conv = sub.add_parser("to-parquet", help="convert to Parquet, streaming in batches")
     conv.add_argument("file")
     conv.add_argument("out")
+    conv.add_argument(
+        "--spatial", choices=["esri", "wkb"], default="esri", help="SpatialObj columns as ESRI shape bytes or WKB"
+    )
     args = parser.parse_args(argv)
     try:
         if args.command == "info":
@@ -30,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
                 extra += f" scale={f.scale}" if f.scale is not None else ""
                 print(f"  {f.name}: {f.type}{extra} -> {polars_dtype(f)}")
         else:
-            scan_yxdb(args.file).sink_parquet(args.out)
+            scan_yxdb(args.file, spatial=args.spatial).sink_parquet(args.out)
             print(f"wrote {args.out}")
     except YxdbError as e:
         print(f"error: {e}", file=sys.stderr)
