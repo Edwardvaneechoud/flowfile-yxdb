@@ -179,3 +179,11 @@ def test_block_header_bit_marks_uncompressed_blocks(tmp_path):
     assert struct.unpack_from("<I", data, pos)[0] & 0x80000000
     (tmp_path / "t.yxdb").write_bytes(bytes(data))
     assert fy.read_yxdb(tmp_path / "t.yxdb")["i"].to_list() == [5]
+
+
+def test_a_leading_tilde_is_the_home_directory(tmp_path, monkeypatch):
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("USERPROFILE", str(tmp_path))
+    write_e1(tmp_path / "home.yxdb", [("id", "Int32")], [[1]])
+    assert fy.yxdb_format("~/home.yxdb") == "e1"
+    assert fy.read_yxdb("~/home.yxdb")["id"].to_list() == [1]

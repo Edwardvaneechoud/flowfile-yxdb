@@ -70,7 +70,7 @@ def parse_schema(xml_text: str) -> list[Field]:
 
 def is_e2(path: str | os.PathLike) -> bool:
     """True when the file starts with the AMP-engine (E2) magic."""
-    with open(path, "rb") as fh:
+    with open(os.path.expanduser(path), "rb") as fh:
         return fh.read(len(MAGIC)) == MAGIC
 
 
@@ -78,7 +78,7 @@ class E2File:
     """An open E2 file, memory-mapped. Use as a context manager, or call ``close()``."""
 
     def __init__(self, path: str | os.PathLike):
-        self.path = os.fspath(path)
+        self.path = os.path.expanduser(path)
         self._fh = open(self.path, "rb")
         try:
             size = os.fstat(self._fh.fileno()).st_size

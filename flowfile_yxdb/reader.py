@@ -51,7 +51,7 @@ def polars_dtype(field: Field) -> pl.DataType:
 
 def yxdb_format(path: str | os.PathLike) -> str:
     """``"e1"`` for a classic-engine file, ``"e2"`` for an AMP-engine file; raises NotYxdbError otherwise."""
-    with open(path, "rb") as fh:
+    with open(os.path.expanduser(path), "rb") as fh:
         head = fh.read(64)
     if head.startswith(E2_MAGIC):
         return "e2"
