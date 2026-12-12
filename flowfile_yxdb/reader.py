@@ -204,11 +204,16 @@ def scan_yxdb(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) -> 
     schema = polars_schema(path)
 
     def source(with_columns, predicate, n_rows, size_hint) -> Iterator[pl.DataFrame]:
+        """Polars passes ``n_rows`` as "the first n rows, before the predicate", so the limit is applied first."""
+        size = size_hint or batch_size
+        if n_rows is not None:
+            if n_rows <= 0:
+                return
+            # Polars' size_hint (100,000 rows) would decode far more than a small limit needs before yielding.
+            size = min(size, n_rows)
         remaining = n_rows
-        for batch in iter_batches(path, size_hint or batch_size):
+        for batch in iter_batches(path, size):
             if remaining is not None:
-                if remaining <= 0:
-                    return
                 batch = batch.head(remaining)
                 remaining -= batch.height
             if predicate is not None:
@@ -216,5 +221,7 @@ def scan_yxdb(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) -> 
             if with_columns is not None:
                 batch = batch.select(with_columns)
             yield batch
+            if remaining == 0:
+                return
 
     return register_io_source(source, schema=schema)

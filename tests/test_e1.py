@@ -9,7 +9,7 @@ import pytest
 from e1_builder import build_e1, record_bytes, write_e1
 
 import flowfile_yxdb as fy
-from flowfile_yxdb import _accel, e1
+from flowfile_yxdb import _accel, e1, reader
 
 pytestmark = pytest.mark.usefixtures("impl")
 
@@ -136,6 +136,21 @@ def test_scan_and_schema_work_for_e1(tmp_path):
     assert fy.polars_schema(path) == pl.Schema({"i": pl.Int32, "s": pl.String})
     out = fy.scan_yxdb(path, batch_size=3).filter(pl.col("i") > 6).collect()
     assert out["s"].to_list() == ["r7", "r8", "r9"]
+
+
+def test_scan_limit_decodes_no_bigger_batches_than_the_limit(tmp_path, monkeypatch):
+    path = write_e1(tmp_path / "t.yxdb", [("i", "Int32")], [[i] for i in range(50)])
+    sizes = []
+    real = reader.iter_batches
+
+    def spy(p, batch_size, **kwargs):
+        sizes.append(batch_size)
+        return real(p, batch_size, **kwargs)
+
+    monkeypatch.setattr(reader, "iter_batches", spy)
+    assert fy.scan_yxdb(path).limit(2).collect()["i"].to_list() == [0, 1]
+    assert sizes and max(sizes) == 2
+    assert fy.scan_yxdb(path).limit(40).filter(pl.col("i") > 35).collect()["i"].to_list() == [36, 37, 38, 39]
 
 
 def test_not_a_yxdb_file_is_refused(tmp_path):
