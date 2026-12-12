@@ -143,6 +143,11 @@ of Tree_Survey_2018) and Maine's county polygons lie inside Maine. Strings in bl
 `ashercurtis/ACCTG521_Labs Tesla_10K-Alteryx.yxdb` is one complete 15.5 MB `<SEC-DOCUMENT>`. Earlier versions read
 the reference as a u32 offset and a u32 length; that second word is 0 in both files, so both came back empty.
 
+SpatialObj polygons follow the ESRI ring rule (outer rings clockwise, holes counter-clockwise), which the WKB
+conversion relies on. In the corpus, all 20,409 single-ring polygons are clockwise; 7,065 counter-clockwise rings sit in
+multi-ring polygons, and every one lies inside a clockwise ring of its polygon (14 touch it at a shared vertex, so a
+point test on their first vertex alone would misplace them). One ring is four collinear points, of zero area.
+
 ### Type-specific null bytes
 
 Seen in the corpus: V_String/V_WString `0x41`, SpatialObj `0x43`, Int32 `0x49`, Int64 `0x4A`, Float `0x4B`, Double

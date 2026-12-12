@@ -624,3 +624,92 @@ def decode_e1_records(const uint8_t[::1] buf, Py_ssize_t pos, Py_ssize_t remaini
         pos = end
         n += 1
     return pos, n
+
+
+# SpatialObj rings (spatial.py holds the grouping logic and the pure-Python versions of these three kernels).
+# A ring is ``count`` little-endian (x, y) doubles starting at byte ``off`` of the shape.
+
+cdef inline double read_double(const uint8_t* p) noexcept nogil:
+    cdef uint64_t u = read_uint(p, 8)
+    cdef double d
+    memcpy(&d, &u, 8)
+    return d
+
+
+cdef inline const uint8_t* ring_at(const uint8_t[::1] shape, Py_ssize_t off, Py_ssize_t count) except NULL:
+    if count < 1 or off < 0 or off + 16 * count > shape.shape[0]:
+        raise ValueError(f"ring of {count} points at byte {off} is outside the shape")
+    return &shape[off]
+
+
+def ring_signed_area(const uint8_t[::1] shape, Py_ssize_t off, Py_ssize_t count):
+    """Shoelace area, positive for a counter-clockwise ring, relative to the first vertex."""
+    cdef const uint8_t* p = ring_at(shape, off, count)
+    cdef double x0 = read_double(p), y0 = read_double(p + 8)
+    cdef double xa = 0, ya = 0, xb, yb, s = 0
+    cdef Py_ssize_t i
+    for i in range(1, count):
+        xb = read_double(p + 16 * i) - x0
+        yb = read_double(p + 16 * i + 8) - y0
+        s += xa * yb - xb * ya
+        xa = xb
+        ya = yb
+    return s / 2
+
+
+def ring_bbox(const uint8_t[::1] shape, Py_ssize_t off, Py_ssize_t count):
+    """(min x, min y, max x, max y) of a ring."""
+    cdef const uint8_t* p = ring_at(shape, off, count)
+    cdef double x0 = read_double(p), y0 = read_double(p + 8), x1 = x0, y1 = y0, x, y
+    cdef Py_ssize_t i
+    for i in range(1, count):
+        x = read_double(p + 16 * i)
+        y = read_double(p + 16 * i + 8)
+        if x < x0:
+            x0 = x
+        if x > x1:
+            x1 = x
+        if y < y0:
+            y0 = y
+        if y > y1:
+            y1 = y
+    return x0, y0, x1, y1
+
+
+cdef bint point_in_ring(double x, double y, const uint8_t* s, Py_ssize_t n) noexcept nogil:
+    cdef bint inside = False
+    cdef Py_ssize_t i
+    cdef double xa = read_double(s + 16 * (n - 1)), ya = read_double(s + 16 * (n - 1) + 8), xb, yb
+    for i in range(n):
+        xb = read_double(s + 16 * i)
+        yb = read_double(s + 16 * i + 8)
+        if (ya > y) != (yb > y) and x < xa + (y - ya) * (xb - xa) / (yb - ya):
+            inside = not inside
+        xa = xb
+        ya = yb
+    return inside
+
+
+def ring_inside(const uint8_t[::1] shape, Py_ssize_t hole_off, Py_ssize_t hole_count, Py_ssize_t shell_off,
+                Py_ssize_t shell_count):
+    """Whether a ring lies inside another, judged by its first vertex that is not also a vertex of the other."""
+    cdef const uint8_t* h = ring_at(shape, hole_off, hole_count)
+    cdef const uint8_t* s = ring_at(shape, shell_off, shell_count)
+    cdef Py_ssize_t i, j
+    cdef double x, y
+    cdef bint shared
+    for i in range(hole_count):
+        x = read_double(h + 16 * i)
+        y = read_double(h + 16 * i + 8)
+        shared = False
+        for j in range(shell_count):
+            if read_double(s + 16 * j) == x and read_double(s + 16 * j + 8) == y:
+                shared = True
+                break
+        if not shared:
+            return point_in_ring(x, y, s, shell_count)
+    if hole_count < 2:
+        return False
+    x = (read_double(h) + read_double(h + 16)) / 2
+    y = (read_double(h + 8) + read_double(h + 24)) / 2
+    return point_in_ring(x, y, s, shell_count)

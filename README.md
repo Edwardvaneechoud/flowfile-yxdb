@@ -20,6 +20,7 @@ df = fy.read_yxdb("output.yxdb")  # one DataFrame
 for batch in fy.iter_batches("big.yxdb", 65_536):  # bounded memory
     ...
 lf = fy.scan_yxdb("big.yxdb")  # LazyFrame (Polars IO plugin)
+geo = fy.read_yxdb("areas.yxdb", spatial="wkb")  # SpatialObj columns as WKB
 
 fy.read_schema("output.yxdb")  # Alteryx field names and types
 fy.yxdb_format("unknown.yxdb")  # "e1" or "e2"; NotYxdbError for anything else
@@ -28,6 +29,7 @@ fy.yxdb_format("unknown.yxdb")  # "e1" or "e2"; NotYxdbError for anything else
 ```bash
 flowfile-yxdb info output.yxdb
 flowfile-yxdb to-parquet output.yxdb output.parquet
+flowfile-yxdb to-parquet areas.yxdb areas.parquet --spatial wkb
 ```
 
 | Alteryx type | Polars type |
@@ -38,7 +40,7 @@ flowfile-yxdb to-parquet output.yxdb output.parquet
 | FixedDecimal | Decimal(38, scale) |
 | String, WString, V_String, V_WString | String |
 | Date, DateTime, Time | Date, Datetime("us"), Time |
-| Blob, SpatialObj | Binary (SpatialObj as Alteryx's raw shape bytes) |
+| Blob, SpatialObj | Binary (SpatialObj as Alteryx's ESRI shape bytes, or WKB with `spatial="wkb"`) |
 
 ## Status
 
@@ -88,6 +90,21 @@ Bool, Byte, Int16, FixedDecimal, DateTime and Blob. A prefix byte that no public
 The main difference from earlier work is the integer encoding: a prefix gives a width of 1 (unsigned), 2, 4 or 8
 (signed) bytes per value. There is no per-file "base" to guess. [FORMAT.md](FORMAT.md) describes both formats, the
 evidence for each part of E2, and what is still unknown (Time and WString have never been seen in a public E2 file).
+
+### Spatial
+
+Alteryx stores a SpatialObj value as an ESRI shape. `spatial="wkb"` (on `read_yxdb`, `iter_batches`, `scan_yxdb`
+and the CLI's `to-parquet --spatial wkb`), or `fy.shape_to_wkb` for one value, converts Point, PolyLine, Polygon and
+MultiPoint to WKB, which Shapely, GeoPandas and DuckDB read. Coordinates are copied as stored; the file does not say
+their coordinate system. The part that needs care is polygons: ESRI lists rings flat, WKB nests holes in their outer
+ring (see the docstring of `flowfile_yxdb/spatial.py` for the rule).
+
+All 241,158 spatial values in the corpus (220,116 points, 21,042 polygons with up to 1,630 parts) give the same
+geometry as [pyshp](https://pypi.org/project/pyshp/) reading the same shapes; `tests/test_corpus.py` checks that no
+vertex is lost and that every hole lies in its outer ring. 592 of those polygons are invalid by Shapely's rules
+(rings that touch themselves), as they are in the source. Shapes with Z or M values have not been seen in an Alteryx
+file and raise `DecodeError`. The conversion adds about 0.2 s per 100,000 single-ring polygons; polygons with holes
+or several parts cost more (about 1 s per 100,000 that have four outer rings with a hole each).
 
 ## Tests
 

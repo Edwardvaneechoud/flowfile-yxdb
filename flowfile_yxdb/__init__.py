@@ -24,6 +24,7 @@ from flowfile_yxdb.reader import (
     scan_yxdb,
     yxdb_format,
 )
+from flowfile_yxdb.spatial import shape_to_wkb
 
 __version__ = "0.1.0"
 
@@ -42,5 +43,6 @@ __all__ = [
     "read_yxdb",
     "record_count",
     "scan_yxdb",
+    "shape_to_wkb",
     "yxdb_format",
 ]

@@ -13,6 +13,7 @@ from flowfile_yxdb.container import MAGIC as E2_MAGIC
 from flowfile_yxdb.container import E2File, Field, split_records
 from flowfile_yxdb.decode import record_decoder
 from flowfile_yxdb.errors import DecodeError, NotYxdbError
+from flowfile_yxdb.spatial import SPATIAL_FORMATS, shapes_to_wkb
 
 DEFAULT_BATCH_SIZE = 65_536
 
@@ -167,17 +168,42 @@ def _block_columns(f: e1.E1File | E2File) -> Iterator[list[list]]:
         yield [list(c) for c in zip(*rows, strict=True)] if rows else [[] for _ in f.fields]
 
 
-def iter_batches(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) -> Iterator[pl.DataFrame]:
+def _check_spatial(spatial: str) -> None:
+    if spatial not in SPATIAL_FORMATS:
+        raise ValueError(f"spatial must be one of {', '.join(map(repr, SPATIAL_FORMATS))}, not {spatial!r}")
+
+
+def _converted(fields: list[Field], blocks: Iterator[list[list]], spatial: str) -> Iterator[list[list]]:
+    """Convert the SpatialObj columns of every block to WKB when ``spatial="wkb"``."""
+    targets = [(j, f.name) for j, f in enumerate(fields) if f.type == "SpatialObj"] if spatial == "wkb" else []
+    if not targets:
+        yield from blocks
+        return
+    record = 0
+    for columns in blocks:
+        for j, name in targets:
+            columns[j] = shapes_to_wkb(columns[j], record, name)
+        record += len(columns[0])
+        yield columns
+
+
+def iter_batches(
+    path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE, *, spatial: str = "esri"
+) -> Iterator[pl.DataFrame]:
     """Yield the file as DataFrames of at most ``batch_size`` rows, so a large file is never one frame.
+
+    ``spatial="esri"`` returns SpatialObj values as Alteryx stores them (ESRI shape bytes); ``spatial="wkb"``
+    converts them to WKB (see :func:`~flowfile_yxdb.spatial.shape_to_wkb`).
 
     Raises :class:`~flowfile_yxdb.errors.DecodeError` at the first record that does not decode exactly.
     """
     if batch_size < 1:
         raise ValueError("batch_size must be at least 1")
+    _check_spatial(spatial)
     with open_yxdb(path) as f:
         pending: list[list] = [[] for _ in f.fields]
         have = 0
-        for columns in _block_columns(f):
+        for columns in _converted(f.fields, _block_columns(f), spatial):
             for acc, values in zip(pending, columns, strict=True):
                 acc.extend(values)
             have += len(columns[0]) if columns else 0
@@ -189,17 +215,25 @@ def iter_batches(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) 
             yield _frame(f.fields, pending)
 
 
-def read_yxdb(path: str | os.PathLike) -> pl.DataFrame:
-    """Read a whole .yxdb file (either engine) into one DataFrame."""
-    frames = list(iter_batches(path))
+def read_yxdb(path: str | os.PathLike, *, spatial: str = "esri") -> pl.DataFrame:
+    """Read a whole .yxdb file (either engine) into one DataFrame.
+
+    ``spatial="wkb"`` converts SpatialObj columns from Alteryx's ESRI shape bytes to WKB.
+    """
+    frames = list(iter_batches(path, spatial=spatial))
     if not frames:
         return pl.DataFrame(schema=polars_schema(path))
     return pl.concat(frames, rechunk=True) if len(frames) > 1 else frames[0]
 
 
-def scan_yxdb(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) -> pl.LazyFrame:
-    """A LazyFrame over the file, read in batches when collected (a Polars IO plugin)."""
+def scan_yxdb(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE, *, spatial: str = "esri") -> pl.LazyFrame:
+    """A LazyFrame over the file, read in batches when collected (a Polars IO plugin).
+
+    ``spatial="wkb"`` converts SpatialObj columns from Alteryx's ESRI shape bytes to WKB.
+    """
     from polars.io.plugins import register_io_source
+
+    _check_spatial(spatial)
 
     schema = polars_schema(path)
 
@@ -212,7 +246,7 @@ def scan_yxdb(path: str | os.PathLike, batch_size: int = DEFAULT_BATCH_SIZE) -> 
             # Polars' size_hint (100,000 rows) would decode far more than a small limit needs before yielding.
             size = min(size, n_rows)
         remaining = n_rows
-        for batch in iter_batches(path, size):
+        for batch in iter_batches(path, size, spatial=spatial):
             if remaining is not None:
                 batch = batch.head(remaining)
                 remaining -= batch.height
